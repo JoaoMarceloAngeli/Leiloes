@@ -1,24 +1,24 @@
 {
  "fonte": "Conab - preço recebido pelo produtor (boi gordo)",
- "baixado_em": "2026-11-28",
+ "baixado_em": "2026-11-30",
  "por_uf": {
   "BA": {
-   "arroba": 388.8,
-   "kg": 25.92,
-   "semana": "16/11 a 20/11/2026",
-   "variacao_4sem": 5.4
+   "arroba": 404.4,
+   "kg": 26.96,
+   "semana": "23/11 a 27/11/2026",
+   "variacao_4sem": 7.4
   },
   "GO": {
-   "arroba": 375.45,
-   "kg": 25.03,
-   "semana": "09/11 a 13/11/2026",
-   "variacao_4sem": 6.1
+   "arroba": 380.55,
+   "kg": 25.37,
+   "semana": "23/11 a 27/11/2026",
+   "variacao_4sem": 5.1
   },
   "MG": {
-   "arroba": 382.35,
-   "kg": 25.49,
-   "semana": "16/11 a 20/11/2026",
-   "variacao_4sem": 4.3
+   "arroba": 387.0,
+   "kg": 25.8,
+   "semana": "23/11 a 27/11/2026",
+   "variacao_4sem": 5.4
   },
   "MS": {
    "arroba": 385.5,
@@ -33,27 +33,27 @@
    "variacao_4sem": 6.6
   },
   "PA": {
-   "arroba": 380.85,
-   "kg": 25.39,
-   "semana": "16/11 a 20/11/2026",
-   "variacao_4sem": 3.5
+   "arroba": 390.75,
+   "kg": 26.05,
+   "semana": "23/11 a 27/11/2026",
+   "variacao_4sem": 3.6
   },
   "PR": {
-   "arroba": 400.05,
-   "kg": 26.67,
-   "semana": "16/11 a 20/11/2026",
-   "variacao_4sem": 3.5
+   "arroba": 402.0,
+   "kg": 26.8,
+   "semana": "23/11 a 27/11/2026",
+   "variacao_4sem": 3.4
   },
   "SP": {
-   "arroba": 391.35,
-   "kg": 26.09,
-   "semana": "16/11 a 20/11/2026",
-   "variacao_4sem": 7.1
+   "arroba": 390.9,
+   "kg": 26.06,
+   "semana": "23/11 a 27/11/2026",
+   "variacao_4sem": 4.9
   },
   "TO": {
    "arroba": 381.6,
    "kg": 25.44,
-   "semana": "16/11 a 20/11/2026",
+   "semana": "23/11 a 27/11/2026",
    "variacao_4sem": 5.4
   }
  }

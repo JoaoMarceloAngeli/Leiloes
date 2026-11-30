@@ -1,134 +1,6 @@
 // Arquivo gerado por scripts/gerar_dados.py - não edite à mão
-window.LEILOES_ATUALIZADO = "2026-11-29";
+window.LEILOES_ATUALIZADO = "2026-11-30";
 window.LEILOES = [
- {
-  "nome": "4° Grupo Suprema - 4ª Etapa",
-  "data": "2026-11-29",
-  "hora": "09:00",
-  "cidade": "Londrina",
-  "uf": "PR",
-  "local": "Estúdio de transmissão (local da fazenda não informado)",
-  "leiloeira": "Programa Leilões",
-  "tipo": "Geral",
-  "modalidade": "Virtual",
-  "raca": "",
-  "link": "https://programaleiloes.com/agenda/leilao/91796-4-grupo-suprema-4-etapa",
-  "fonte": "programa_leiloes",
-  "lat": -23.304,
-  "lng": -51.1691
- },
- {
-  "nome": "Leilão Virtual Circuito Matinha - Touros Jovens",
-  "data": "2026-11-29",
-  "hora": "09:00",
-  "cidade": "Londrina",
-  "uf": "PR",
-  "local": "Estúdio de transmissão (local da fazenda não informado)",
-  "leiloeira": "Programa Leilões",
-  "tipo": "Reprodutores",
-  "modalidade": "Virtual",
-  "raca": "Nelore PO",
-  "link": "https://programaleiloes.com/agenda/leilao/91674-leilao-virtual-circuito-matinha-touros-jovens",
-  "fonte": "programa_leiloes",
-  "lat": -23.304,
-  "lng": -51.1691
- },
- {
-  "nome": "Leilão Snl Fest 2026",
-  "data": "2026-11-29",
-  "hora": "10:00",
-  "cidade": "Domingos Martins",
-  "uf": "ES",
-  "local": "Sítio Arara Azul",
-  "leiloeira": "Snl Agropecuária",
-  "tipo": "Geral",
-  "modalidade": "Presencial",
-  "raca": "Nelore",
-  "link": "https://www.nelore.org.br/agenda-de-leiloes/",
-  "fonte": "acnb_nelore, programa_leiloes, canal_do_criador",
-  "lat": -20.3603,
-  "lng": -40.6594
- },
- {
-  "nome": "574º Leilão Virtual Mb Leilões",
-  "data": "2026-11-29",
-  "hora": "10:00",
-  "cidade": "Cuiabá",
-  "uf": "MT",
-  "local": "Transmissão: Canal do Boi",
-  "leiloeira": "MB Leilões",
-  "tipo": "Geral",
-  "modalidade": "Virtual",
-  "raca": "",
-  "link": "https://arrobaplay.com/leiloes/574-leilao-virtual-mb-leiloes",
-  "fonte": "canal_do_boi",
-  "lat": -15.601,
-  "lng": -56.0974
- },
- {
-  "nome": "Leilão Gir Leiteiro & Girolando Marques",
-  "data": "2026-11-29",
-  "hora": "10:00",
-  "cidade": "Londrina",
-  "uf": "PR",
-  "local": "Estúdio de transmissão (local da fazenda não informado)",
-  "leiloeira": "Programa Leilões",
-  "tipo": "Leite",
-  "modalidade": "Virtual",
-  "raca": "Girolando - Gir",
-  "link": "https://programaleiloes.com/agenda/leilao/91795-leilao-gir-leiteiro-girolando-marques",
-  "fonte": "programa_leiloes",
-  "lat": -23.304,
-  "lng": -51.1691
- },
- {
-  "nome": "7º Leilão Capital do Nortão",
-  "data": "2026-11-29",
-  "hora": "14:00",
-  "cidade": "Sinop",
-  "uf": "MT",
-  "local": "Tatersal Waldir Doerner",
-  "leiloeira": "Ricardo Nicolau Leilões",
-  "tipo": "Geral",
-  "modalidade": "Presencial + TV",
-  "raca": "",
-  "link": "https://arrobaplay.com/leiloes/7-leilao-capital-do-nortao",
-  "fonte": "canal_do_boi",
-  "lat": -11.8604,
-  "lng": -55.5091
- },
- {
-  "nome": "Leilão Virtual Fazenda Elídio Lima & Convidados",
-  "data": "2026-11-29",
-  "hora": "14:00",
-  "cidade": "Cuiabá",
-  "uf": "MT",
-  "local": "Transmissão: AgroCanal",
-  "leiloeira": "Programa Leilões",
-  "tipo": "Corte",
-  "modalidade": "Virtual",
-  "raca": "",
-  "link": "https://programaleiloes.com/agenda/leilao/91625-leilao-virtual-fazenda-elidio-lima-convidados",
-  "fonte": "programa_leiloes",
-  "lat": -15.601,
-  "lng": -56.0974
- },
- {
-  "nome": "Leilão Leiloboi Virtual de Corte",
-  "data": "2026-11-29",
-  "hora": "17:00",
-  "cidade": "Campo Grande",
-  "uf": "MS",
-  "local": "Virtual - Sede Leiloboi Em Campo Grande/ms",
-  "leiloeira": "Leiloboi",
-  "tipo": "Corte",
-  "modalidade": "Virtual",
-  "raca": "",
-  "link": "https://leiloboi.com/leiloes/leilao-leiloboi-virtual-de-corte-4069",
-  "fonte": "leiloboi",
-  "lat": -20.4486,
-  "lng": -54.6295
- },
  {
   "nome": "Leilão semanal - Brasil Leilões",
   "data": "2026-11-30",
@@ -874,6 +746,22 @@ window.LEILOES = [
   "lng": -49.086151
  },
  {
+  "nome": "Leilão Virtual Mercado do Leite",
+  "data": "2026-12-08",
+  "hora": "10:00",
+  "cidade": "Campo Belo",
+  "uf": "MG",
+  "local": "Transmissão: AgroCanal",
+  "leiloeira": "Aliança Agronegócio",
+  "tipo": "Leite",
+  "modalidade": "Virtual",
+  "raca": "",
+  "link": "https://arrobaplay.com/leiloes/leilao-virtual-mercado-do-leite-bc67",
+  "fonte": "canal_do_boi",
+  "lat": -20.8932,
+  "lng": -45.2699
+ },
+ {
   "nome": "1º Leilão Virtual Nelore Xito",
   "data": "2026-12-08",
   "hora": "19:00",
@@ -974,17 +862,17 @@ window.LEILOES = [
   "nome": "Leilão Nelore DR. Leandro",
   "data": "2026-12-09",
   "hora": "19:00",
-  "cidade": "Londrina",
-  "uf": "PR",
-  "local": "Estúdio de transmissão (local da fazenda não informado)",
+  "cidade": "Araçatuba",
+  "uf": "SP",
+  "local": "Transmissão: Canal do Criador",
   "leiloeira": "Central Leilões",
   "tipo": "Geral",
-  "modalidade": "Virtual",
+  "modalidade": "Transmitido na TV",
   "raca": "Nelore",
   "link": "https://canaldocriador.com.br/leilao/leilao-nelore-dr-leandro/",
   "fonte": "canal_do_criador",
-  "lat": -23.304,
-  "lng": -51.1691
+  "lat": -21.2076,
+  "lng": -50.4401
  },
  {
   "nome": "Leilão Super Trinca - Nelore Scal",
@@ -1051,6 +939,22 @@ window.LEILOES = [
   "previsto": true,
   "lat": -13.653724,
   "lng": -48.867818
+ },
+ {
+  "nome": "Leilão Nelore Original",
+  "data": "2026-12-10",
+  "hora": "19:00",
+  "cidade": "Araçatuba",
+  "uf": "SP",
+  "local": "Transmissão: Canal do Criador",
+  "leiloeira": "Central Leilões",
+  "tipo": "Geral",
+  "modalidade": "Transmitido na TV",
+  "raca": "Nelore",
+  "link": "https://canaldocriador.com.br/leilao/leilao-nelore-original/",
+  "fonte": "canal_do_criador",
+  "lat": -21.2076,
+  "lng": -50.4401
  },
  {
   "nome": "Leilão Super Trinca - Nelore Scal",
@@ -1327,9 +1231,9 @@ window.LEILOES = [
   "lng": -49.126895
  },
  {
-  "nome": "Leilão Confraternização 2026 - Leilão Virtual Qualidade Total e Leilão Central Pantanal Coxim",
+  "nome": "Leilão Confraternização 2026 - Leilão Virtual Qualidade Total",
   "data": "2026-12-14",
-  "hora": "18:00",
+  "hora": "17:00",
   "cidade": "Araçatuba",
   "uf": "SP",
   "local": "Vila das Carnes",
@@ -1337,7 +1241,7 @@ window.LEILOES = [
   "tipo": "Corte",
   "modalidade": "Virtual",
   "raca": "",
-  "link": "https://www.centralleiloes.com.br/leilao-2642-leilao-confraternizacao-2026--leilao-virtual-qualidade-total-e-leilao-central-pantanal-coxim",
+  "link": "https://www.centralleiloes.com.br/leilao-2642-leilao-confraternizacao-2026--leilao-virtual-qualidade-total",
   "fonte": "central_leiloes",
   "lat": -21.2076,
   "lng": -50.4401
@@ -1390,6 +1294,22 @@ window.LEILOES = [
   "previsto": true,
   "lat": -14.01469,
   "lng": -49.086151
+ },
+ {
+  "nome": "Leilão da Apae",
+  "data": "2026-12-15",
+  "hora": "19:00",
+  "cidade": "Cuiabá",
+  "uf": "MT",
+  "local": "Parque de Exposições Jonas Pinheiro",
+  "leiloeira": "MB Leilões",
+  "tipo": "Geral",
+  "modalidade": "Presencial + TV",
+  "raca": "",
+  "link": "https://arrobaplay.com/leiloes/leilao-virtual-da-apae",
+  "fonte": "canal_do_boi",
+  "lat": -15.601,
+  "lng": -56.0974
  },
  {
   "nome": "Leilão Virtual Nelore Ibaneis.",
@@ -1502,7 +1422,7 @@ window.LEILOES = [
   "modalidade": "Virtual",
   "raca": "Nelore PO",
   "link": "https://programaleiloes.com/agenda/leilao/91835-6-leilao-nelore-bank-matrizes",
-  "fonte": "programa_leiloes, canal_do_criador",
+  "fonte": "programa_leiloes",
   "lat": -23.304,
   "lng": -51.1691
  },
@@ -1890,4 +1810,4 @@ window.RECINTOS = [
   "fonte": "google_maps (link enviado)"
  }
 ];
-window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-11-28", "por_uf": {"BA": {"arroba": 388.8, "kg": 25.92, "semana": "16/11 a 20/11/2026", "variacao_4sem": 5.4}, "GO": {"arroba": 375.45, "kg": 25.03, "semana": "09/11 a 13/11/2026", "variacao_4sem": 6.1}, "MG": {"arroba": 382.35, "kg": 25.49, "semana": "16/11 a 20/11/2026", "variacao_4sem": 4.3}, "MS": {"arroba": 385.5, "kg": 25.7, "semana": "16/11 a 20/11/2026", "variacao_4sem": 4.0}, "MT": {"arroba": 371.55, "kg": 24.77, "semana": "16/11 a 20/11/2026", "variacao_4sem": 6.6}, "PA": {"arroba": 380.85, "kg": 25.39, "semana": "16/11 a 20/11/2026", "variacao_4sem": 3.5}, "PR": {"arroba": 400.05, "kg": 26.67, "semana": "16/11 a 20/11/2026", "variacao_4sem": 3.5}, "SP": {"arroba": 391.35, "kg": 26.09, "semana": "16/11 a 20/11/2026", "variacao_4sem": 7.1}, "TO": {"arroba": 381.6, "kg": 25.44, "semana": "16/11 a 20/11/2026", "variacao_4sem": 5.4}}};
+window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-11-30", "por_uf": {"BA": {"arroba": 404.4, "kg": 26.96, "semana": "23/11 a 27/11/2026", "variacao_4sem": 7.4}, "GO": {"arroba": 380.55, "kg": 25.37, "semana": "23/11 a 27/11/2026", "variacao_4sem": 5.1}, "MG": {"arroba": 387.0, "kg": 25.8, "semana": "23/11 a 27/11/2026", "variacao_4sem": 5.4}, "MS": {"arroba": 385.5, "kg": 25.7, "semana": "16/11 a 20/11/2026", "variacao_4sem": 4.0}, "MT": {"arroba": 371.55, "kg": 24.77, "semana": "16/11 a 20/11/2026", "variacao_4sem": 6.6}, "PA": {"arroba": 390.75, "kg": 26.05, "semana": "23/11 a 27/11/2026", "variacao_4sem": 3.6}, "PR": {"arroba": 402.0, "kg": 26.8, "semana": "23/11 a 27/11/2026", "variacao_4sem": 3.4}, "SP": {"arroba": 390.9, "kg": 26.06, "semana": "23/11 a 27/11/2026", "variacao_4sem": 4.9}, "TO": {"arroba": 381.6, "kg": 25.44, "semana": "23/11 a 27/11/2026", "variacao_4sem": 5.4}}};
