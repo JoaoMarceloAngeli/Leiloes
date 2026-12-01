@@ -117,9 +117,7 @@ def ler_precos() -> dict:
     return json.loads(arq.read_text(encoding="utf-8")) if arq.exists() else {}
 
 
-def ler_recintos() -> list:
-    """Locais fixos com leilões frequentes (data/recintos.csv, via scripts/adicionar_recinto.py)."""
-    arq = DADOS / "recintos.csv"
+def ler_csv_recintos(arq: Path) -> list:
     if not arq.exists():
         return []
     with open(arq, encoding="utf-8-sig") as f:
@@ -130,6 +128,36 @@ def ler_recintos() -> list:
             except (TypeError, ValueError):
                 continue
             recintos.append({k: v.strip() if isinstance(v, str) else v for k, v in r.items()})
+    return recintos
+
+
+# Palavras que não ajudam a dizer se dois locais são o mesmo
+GENERICAS_LOCAL = {"leiloes", "leilao", "rurais", "rural", "eventos", "agronegocios", "ltda"}
+
+
+def mesmo_local(a: dict, b: dict) -> bool:
+    """Mesma cidade e mesmo nome, sem contar palavras genéricas: 'Araguaia Leilões' x 'Araguaia Leilões Rurais'.
+    ('Vale do Araguaia Leilões' é outro local.)"""
+    if a["uf"] != b["uf"] or normalizar(a["cidade"]) != normalizar(b["cidade"]):
+        return False
+    ta = {t for t in re.findall(r"[a-z0-9]+", normalizar(a["nome"])) if t not in GENERICAS_LOCAL | PALAVRAS_IGNORADAS}
+    tb = {t for t in re.findall(r"[a-z0-9]+", normalizar(b["nome"])) if t not in GENERICAS_LOCAL | PALAVRAS_IGNORADAS}
+    return bool(ta) and ta == tb
+
+
+def ler_recintos() -> list:
+    """Locais fixos de leilão: os cadastrados à mão (data/recintos.csv, com o ponto exato do Google Maps)
+    e o cadastro da Agrodefesa (data/agrodefesa_locais.csv, via scripts/importar_agrodefesa.py).
+    Quando os dois têm o mesmo local, vale o cadastrado à mão e a Agrodefesa só completa o que falta."""
+    recintos = ler_csv_recintos(DADOS / "recintos.csv")
+    for r in ler_csv_recintos(DADOS / "agrodefesa_locais.csv"):
+        igual = next((m for m in recintos if mesmo_local(m, r)), None)
+        if igual:
+            for campo in ("dias", "telefone", "site"):
+                if r.get(campo) and not igual.get(campo):
+                    igual[campo] = r[campo]
+            continue
+        recintos.append(r)
     return sorted(recintos, key=lambda r: (r["uf"], r["cidade"], r["nome"]))
 
 

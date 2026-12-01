@@ -60,6 +60,13 @@ python scripts/gerar_dados.py
 No Google Maps, abra o local, toque em **Compartilhar** e copie o link. O script lê nome e coordenadas
 do link, acha o município mais próximo e grava em `data/recintos.csv`, que também pode ser editado à mão.
 
+Os locais de leilão de Goiás do **cadastro de eventos pecuários da Agrodefesa** (planilha recebida por
+pedido de acesso à informação) ficam em `data/agrodefesa_locais.csv`. Para importar uma planilha nova:
+
+    python scripts/importar_agrodefesa.py caminho/da/planilha.xlsx
+
+Quando um local já está em `data/recintos.csv`, vale o de lá (ponto exato do Google Maps).
+
 ## Próximos passos
 
 - Criar coletores para as agendas das principais leiloeiras e portais.
