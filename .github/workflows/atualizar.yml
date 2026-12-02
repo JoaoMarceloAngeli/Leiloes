@@ -22,9 +22,6 @@ concurrency:
 jobs:
   atualizar:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.publicar.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -57,5 +54,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
+
+  publicar:
+    needs: atualizar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publicar.outputs.page_url }}
+    steps:
       - id: publicar
         uses: actions/deploy-pages@v4
