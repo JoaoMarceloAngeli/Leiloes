@@ -1,55 +1,6 @@
 // Arquivo gerado por scripts/gerar_dados.py - não edite à mão
-window.LEILOES_ATUALIZADO = "2026-12-02";
+window.LEILOES_ATUALIZADO = "2026-12-03";
 window.LEILOES = [
- {
-  "nome": "Leilão semanal - Sindicato Rural de Porangatu",
-  "data": "2026-12-02",
-  "hora": "",
-  "cidade": "Porangatu",
-  "uf": "GO",
-  "local": "Parque de Exposições Agropecuárias Hilton Monteiro da Rocha",
-  "leiloeira": "Sindicato Rural de Porangatu",
-  "tipo": "",
-  "modalidade": "Presencial",
-  "raca": "",
-  "link": "https://maps.app.goo.gl/WwFzUXauDNWgKEea8",
-  "fonte": "recinto (dia fixo)",
-  "previsto": true,
-  "lat": -13.443501,
-  "lng": -49.140695
- },
- {
-  "nome": "Leilão Virtual Gado de Corte 02-12-2026 16h",
-  "data": "2026-12-02",
-  "hora": "16:00",
-  "cidade": "Aquidauana",
-  "uf": "MS",
-  "local": "Sede LN Leilões (leilão virtual)",
-  "leiloeira": "LN Leilões",
-  "tipo": "Corte",
-  "modalidade": "Virtual",
-  "raca": "",
-  "link": "https://www.lnleiloes.com.br/leilao-detalhes/1096",
-  "fonte": "ln_leiloes",
-  "lat": -20.4666,
-  "lng": -55.7868
- },
- {
-  "nome": "Leilão Nelore Paranã - Especial Final de Ano",
-  "data": "2026-12-02",
-  "hora": "19:00",
-  "cidade": "São Paulo",
-  "uf": "SP",
-  "local": "Estúdio de transmissão (local da fazenda não informado)",
-  "leiloeira": "Programa Leilões",
-  "tipo": "Elite",
-  "modalidade": "Virtual",
-  "raca": "Nelore PO",
-  "link": "https://programaleiloes.com/agenda/leilao/91800-leilao-nelore-parana-especial-final-de-ano",
-  "fonte": "programa_leiloes",
-  "lat": -23.5329,
-  "lng": -46.6395
- },
  {
   "nome": "Leilão semanal - Casa Branca Leilões",
   "data": "2026-12-03",
@@ -246,22 +197,6 @@ window.LEILOES = [
   "lng": -46.6395
  },
  {
-  "nome": "3° Leilão Virtual Jumasa e Convidados - 1ª Etapa",
-  "data": "2026-12-04",
-  "hora": "19:30",
-  "cidade": "Londrina",
-  "uf": "PR",
-  "local": "Estúdio de transmissão (local da fazenda não informado)",
-  "leiloeira": "Programa Leilões",
-  "tipo": "Geral",
-  "modalidade": "Virtual",
-  "raca": "",
-  "link": "https://programaleiloes.com/agenda/leilao/91899-3-leilao-virtual-jumasa-e-convidados-1-etapa",
-  "fonte": "programa_leiloes",
-  "lat": -23.304,
-  "lng": -51.1691
- },
- {
   "nome": "Leilão Virtual Qualidade Total",
   "data": "2026-12-05",
   "hora": "10:00",
@@ -294,7 +229,7 @@ window.LEILOES = [
   "lng": -40.8442
  },
  {
-  "nome": "3° Leilão Virtual Jumasa e Convidados - 2ª Etapa",
+  "nome": "3° Leilão Virtual Jumasa e Convidados - 1ª Etapa",
   "data": "2026-12-05",
   "hora": "12:00",
   "cidade": "Londrina",
@@ -304,7 +239,7 @@ window.LEILOES = [
   "tipo": "Geral",
   "modalidade": "Virtual",
   "raca": "",
-  "link": "https://programaleiloes.com/agenda/leilao/91900-3-leilao-virtual-jumasa-e-convidados-2-etapa",
+  "link": "https://programaleiloes.com/agenda/leilao/91900-3-leilao-virtual-jumasa-e-convidados-1-etapa",
   "fonte": "programa_leiloes",
   "lat": -23.304,
   "lng": -51.1691
@@ -390,7 +325,7 @@ window.LEILOES = [
   "lng": -56.0974
  },
  {
-  "nome": "3° Leilão Virtual Jumasa e Convidados - 3ª Etapa",
+  "nome": "3° Leilão Virtual Jumasa e Convidados - 2ª Etapa",
   "data": "2026-12-06",
   "hora": "09:00",
   "cidade": "Londrina",
@@ -400,7 +335,7 @@ window.LEILOES = [
   "tipo": "Geral",
   "modalidade": "Virtual",
   "raca": "",
-  "link": "https://programaleiloes.com/agenda/leilao/91903-3-leilao-virtual-jumasa-e-convidados-3-etapa",
+  "link": "https://programaleiloes.com/agenda/leilao/91903-3-leilao-virtual-jumasa-e-convidados-2-etapa",
   "fonte": "programa_leiloes",
   "lat": -23.304,
   "lng": -51.1691
@@ -452,6 +387,22 @@ window.LEILOES = [
   "fonte": "canal_do_boi",
   "lat": -15.6276,
   "lng": -58.1772
+ },
+ {
+  "nome": "Leilão Virtual Mercado do Leite",
+  "data": "2026-12-06",
+  "hora": "10:00",
+  "cidade": "Campo Belo",
+  "uf": "MG",
+  "local": "Transmissão: AgroCanal",
+  "leiloeira": "Aliança Agronegócio",
+  "tipo": "Leite",
+  "modalidade": "Virtual",
+  "raca": "",
+  "link": "https://arrobaplay.com/leiloes/leilao-virtual-mercado-do-leite-bc67",
+  "fonte": "canal_do_boi",
+  "lat": -20.8932,
+  "lng": -45.2699
  },
  {
   "nome": "Leilão Nelore Mcn",
@@ -551,6 +502,22 @@ window.LEILOES = [
   "lng": -51.1691
  },
  {
+  "nome": "5º Leilão Virtual Tropa Bocaina",
+  "data": "2026-12-07",
+  "hora": "20:00",
+  "cidade": "Uberaba",
+  "uf": "MG",
+  "local": "Transmissão: Canal do Boi",
+  "leiloeira": "FIEL LEILÕES",
+  "tipo": "Geral",
+  "modalidade": "Virtual",
+  "raca": "",
+  "link": "https://arrobaplay.com/leiloes/5-leilao-virtual-tropa-bocaina",
+  "fonte": "canal_do_boi",
+  "lat": -19.7472,
+  "lng": -47.9381
+ },
+ {
   "nome": "Leilão semanal - Mara Rosa Leilões",
   "data": "2026-12-08",
   "hora": "",
@@ -566,22 +533,6 @@ window.LEILOES = [
   "previsto": true,
   "lat": -14.01469,
   "lng": -49.086151
- },
- {
-  "nome": "Leilão Virtual Mercado do Leite",
-  "data": "2026-12-08",
-  "hora": "10:00",
-  "cidade": "Campo Belo",
-  "uf": "MG",
-  "local": "Transmissão: AgroCanal",
-  "leiloeira": "Aliança Agronegócio",
-  "tipo": "Leite",
-  "modalidade": "Virtual",
-  "raca": "",
-  "link": "https://arrobaplay.com/leiloes/leilao-virtual-mercado-do-leite-bc67",
-  "fonte": "canal_do_boi",
-  "lat": -20.8932,
-  "lng": -45.2699
  },
  {
   "nome": "1º Leilão Virtual Nelore Xito",
@@ -827,7 +778,7 @@ window.LEILOES = [
   "lng": -51.1691
  },
  {
-  "nome": "Leilão Elite Bavaresco",
+  "nome": "Leilão Virtual Elite RS Agropecuária",
   "data": "2026-12-10",
   "hora": "20:00",
   "cidade": "Londrina",
@@ -837,7 +788,7 @@ window.LEILOES = [
   "tipo": "Elite",
   "modalidade": "Virtual",
   "raca": "Nelore PO",
-  "link": "https://programaleiloes.com/agenda/leilao/91817-leilao-elite-bavaresco",
+  "link": "https://programaleiloes.com/agenda/leilao/91817-leilao-virtual-elite-rs-agropecuaria",
   "fonte": "programa_leiloes",
   "lat": -23.304,
   "lng": -51.1691
@@ -858,6 +809,22 @@ window.LEILOES = [
   "previsto": true,
   "lat": -14.29474,
   "lng": -49.150588
+ },
+ {
+  "nome": "9ª Edição Leilão Virtual Oferta do Dia",
+  "data": "2026-12-11",
+  "hora": "18:00",
+  "cidade": "Cuiabá",
+  "uf": "MT",
+  "local": "Transmissão: Remate Web Plus",
+  "leiloeira": "Programa Leilões",
+  "tipo": "Corte",
+  "modalidade": "Virtual",
+  "raca": "",
+  "link": "https://programaleiloes.com/agenda/leilao/91916-9-edicao-leilao-virtual-oferta-do-dia",
+  "fonte": "programa_leiloes",
+  "lat": -15.601,
+  "lng": -56.0974
  },
  {
   "nome": "10º Leilão Jóias da Raça Nelore",
@@ -1004,6 +971,38 @@ window.LEILOES = [
   "lng": -42.7799
  },
  {
+  "nome": "8° Leilão Giro do Gir",
+  "data": "2026-12-12",
+  "hora": "14:00",
+  "cidade": "Salvador",
+  "uf": "BA",
+  "local": "Transmissão: Remate Web",
+  "leiloeira": "Programa Leilões",
+  "tipo": "Geral",
+  "modalidade": "Transmitido na TV",
+  "raca": "Gir",
+  "link": "https://programaleiloes.com/agenda/leilao/91918-8-leilao-giro-do-gir",
+  "fonte": "programa_leiloes",
+  "lat": -12.9718,
+  "lng": -38.5011
+ },
+ {
+  "nome": "Leilão Novo Tempo Agropecuária",
+  "data": "2026-12-12",
+  "hora": "14:00",
+  "cidade": "Londrina",
+  "uf": "PR",
+  "local": "Estúdio de transmissão (local da fazenda não informado)",
+  "leiloeira": "Programa Leilões",
+  "tipo": "Leite",
+  "modalidade": "Virtual",
+  "raca": "Girolando",
+  "link": "https://programaleiloes.com/agenda/leilao/91917-leilao-novo-tempo-agropecuaria",
+  "fonte": "programa_leiloes",
+  "lat": -23.304,
+  "lng": -51.1691
+ },
+ {
   "nome": "II Leilão Conexão Genética e Amigos",
   "data": "2026-12-13",
   "hora": "09:00",
@@ -1082,6 +1081,22 @@ window.LEILOES = [
   "fonte": "canal_do_boi",
   "lat": -15.601,
   "lng": -56.0974
+ },
+ {
+  "nome": "Leilão Guarita Origens",
+  "data": "2026-12-13",
+  "hora": "10:00",
+  "cidade": "Londrina",
+  "uf": "PR",
+  "local": "Estúdio de transmissão (local da fazenda não informado)",
+  "leiloeira": "Programa Leilões",
+  "tipo": "Geral",
+  "modalidade": "Virtual",
+  "raca": "Brangus",
+  "link": "https://programaleiloes.com/agenda/leilao/91919-leilao-guarita-origens",
+  "fonte": "programa_leiloes",
+  "lat": -23.304,
+  "lng": -51.1691
  },
  {
   "nome": "Leilão Criadores de Nova Canaã do Norte",
@@ -1263,7 +1278,7 @@ window.LEILOES = [
   "lng": -49.140695
  },
  {
-  "nome": "Touros Edap",
+  "nome": "Leilão Virtual Touros Edap",
   "data": "2026-12-16",
   "hora": "20:00",
   "cidade": "Londrina",
@@ -1273,7 +1288,7 @@ window.LEILOES = [
   "tipo": "Reprodutores",
   "modalidade": "Virtual",
   "raca": "Nelore PO",
-  "link": "https://programaleiloes.com/agenda/leilao/91834-touros-edap",
+  "link": "https://programaleiloes.com/agenda/leilao/91834-leilao-virtual-touros-edap",
   "fonte": "programa_leiloes",
   "lat": -23.304,
   "lng": -51.1691
@@ -1544,6 +1559,23 @@ window.LEILOES = [
   "previsto": true,
   "lat": -14.01469,
   "lng": -49.086151
+ },
+ {
+  "nome": "Leilão semanal - Sindicato Rural de Porangatu",
+  "data": "2026-12-30",
+  "hora": "",
+  "cidade": "Porangatu",
+  "uf": "GO",
+  "local": "Parque de Exposições Agropecuárias Hilton Monteiro da Rocha",
+  "leiloeira": "Sindicato Rural de Porangatu",
+  "tipo": "",
+  "modalidade": "Presencial",
+  "raca": "",
+  "link": "https://maps.app.goo.gl/WwFzUXauDNWgKEea8",
+  "fonte": "recinto (dia fixo)",
+  "previsto": true,
+  "lat": -13.443501,
+  "lng": -49.140695
  }
 ];
 window.RECINTOS = [
