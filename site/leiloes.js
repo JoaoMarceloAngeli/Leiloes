@@ -1,87 +1,6 @@
 // Arquivo gerado por scripts/gerar_dados.py - não edite à mão
-window.LEILOES_ATUALIZADO = "2026-12-04";
+window.LEILOES_ATUALIZADO = "2026-12-05";
 window.LEILOES = [
- {
-  "nome": "Leilão semanal - Bambu Leilões",
-  "data": "2026-12-04",
-  "hora": "",
-  "cidade": "Campinorte",
-  "uf": "GO",
-  "local": "Bambu Leilões",
-  "leiloeira": "Bambu Leilões",
-  "tipo": "",
-  "modalidade": "Presencial",
-  "raca": "",
-  "link": "https://maps.app.goo.gl/XLkT73SYQnRxAddk7",
-  "fonte": "recinto (dia fixo)",
-  "previsto": true,
-  "lat": -14.29474,
-  "lng": -49.150588
- },
- {
-  "nome": "Vitrine Holandês",
-  "data": "2026-12-04",
-  "hora": "09:00",
-  "cidade": "Londrina",
-  "uf": "PR",
-  "local": "Estúdio de transmissão (local da fazenda não informado)",
-  "leiloeira": "Programa Leilões",
-  "tipo": "Leite",
-  "modalidade": "Virtual",
-  "raca": "Holandês",
-  "link": "https://programaleiloes.com/agenda/leilao/91921-vitrine-holandes",
-  "fonte": "programa_leiloes",
-  "lat": -23.304,
-  "lng": -51.1691
- },
- {
-  "nome": "3º Leilão de Corte dos Amigos - Dourados/ms",
-  "data": "2026-12-04",
-  "hora": "19:00",
-  "cidade": "Dourados",
-  "uf": "MS",
-  "local": "Parque de Exposicões de Dourados/ms",
-  "leiloeira": "Leiloboi",
-  "tipo": "Corte",
-  "modalidade": "Presencial",
-  "raca": "",
-  "link": "https://leiloboi.com/leiloes/3-leilao-de-corte-dos-amigos-dourados-ms-4074",
-  "fonte": "leiloboi",
-  "lat": -22.2231,
-  "lng": -54.812
- },
- {
-  "nome": "Leilão Raízes do Futuro",
-  "data": "2026-12-04",
-  "hora": "19:00",
-  "cidade": "Salvador",
-  "uf": "BA",
-  "local": "Transmissão: Remate Web",
-  "leiloeira": "Programa Leilões",
-  "tipo": "Elite",
-  "modalidade": "Transmitido na TV",
-  "raca": "Nelore PO",
-  "link": "https://programaleiloes.com/agenda/leilao/91803-leilao-raizes-do-futuro",
-  "fonte": "programa_leiloes",
-  "lat": -12.9718,
-  "lng": -38.5011
- },
- {
-  "nome": "Leilão Virtual ABCZ Jovem",
-  "data": "2026-12-04",
-  "hora": "19:00",
-  "cidade": "São Paulo",
-  "uf": "SP",
-  "local": "Estúdio de transmissão (local da fazenda não informado)",
-  "leiloeira": "Programa Leilões",
-  "tipo": "Elite",
-  "modalidade": "Virtual",
-  "raca": "Nelore PO",
-  "link": "https://programaleiloes.com/agenda/leilao/91868-leilao-virtual-abcz-jovem",
-  "fonte": "programa_leiloes, canal_do_criador",
-  "lat": -23.5329,
-  "lng": -46.6395
- },
  {
   "nome": "Leilão Virtual Qualidade Total",
   "data": "2026-12-05",
@@ -1560,6 +1479,23 @@ window.LEILOES = [
   "previsto": true,
   "lat": -13.653724,
   "lng": -48.867818
+ },
+ {
+  "nome": "Leilão semanal - Bambu Leilões",
+  "data": "2027-01-01",
+  "hora": "",
+  "cidade": "Campinorte",
+  "uf": "GO",
+  "local": "Bambu Leilões",
+  "leiloeira": "Bambu Leilões",
+  "tipo": "",
+  "modalidade": "Presencial",
+  "raca": "",
+  "link": "https://maps.app.goo.gl/XLkT73SYQnRxAddk7",
+  "fonte": "recinto (dia fixo)",
+  "previsto": true,
+  "lat": -14.29474,
+  "lng": -49.150588
  },
  {
   "nome": "578º Leilão Virtual Mb Leilões",
@@ -4634,4 +4570,4 @@ window.RECINTOS = [
   "fonte": "agrodefesa (LAI)"
  }
 ];
-window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-04", "por_uf": {"BA": {"arroba": 404.4, "kg": 26.96, "semana": "23/11 a 27/11/2026", "variacao_4sem": 7.4}, "GO": {"arroba": 380.55, "kg": 25.37, "semana": "23/11 a 27/11/2026", "variacao_4sem": 5.1}, "MG": {"arroba": 387.0, "kg": 25.8, "semana": "23/11 a 27/11/2026", "variacao_4sem": 5.4}, "MS": {"arroba": 385.2, "kg": 25.68, "semana": "23/11 a 27/11/2026", "variacao_4sem": 3.0}, "MT": {"arroba": 372.45, "kg": 24.83, "semana": "23/11 a 27/11/2026", "variacao_4sem": 5.7}, "PA": {"arroba": 390.75, "kg": 26.05, "semana": "23/11 a 27/11/2026", "variacao_4sem": 3.6}, "PR": {"arroba": 402.0, "kg": 26.8, "semana": "23/11 a 27/11/2026", "variacao_4sem": 3.4}, "SP": {"arroba": 390.9, "kg": 26.06, "semana": "23/11 a 27/11/2026", "variacao_4sem": 4.9}, "TO": {"arroba": 381.6, "kg": 25.44, "semana": "23/11 a 27/11/2026", "variacao_4sem": 5.4}}};
+window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-05", "por_uf": {"BA": {"arroba": 404.4, "kg": 26.96, "semana": "23/11 a 27/11/2026", "variacao_4sem": 7.4}, "GO": {"arroba": 380.55, "kg": 25.37, "semana": "23/11 a 27/11/2026", "variacao_4sem": 5.1}, "MG": {"arroba": 387.0, "kg": 25.8, "semana": "23/11 a 27/11/2026", "variacao_4sem": 5.4}, "MS": {"arroba": 385.2, "kg": 25.68, "semana": "23/11 a 27/11/2026", "variacao_4sem": 3.0}, "MT": {"arroba": 372.45, "kg": 24.83, "semana": "23/11 a 27/11/2026", "variacao_4sem": 5.7}, "PA": {"arroba": 390.75, "kg": 26.05, "semana": "23/11 a 27/11/2026", "variacao_4sem": 3.6}, "PR": {"arroba": 402.0, "kg": 26.8, "semana": "23/11 a 27/11/2026", "variacao_4sem": 3.4}, "SP": {"arroba": 390.9, "kg": 26.06, "semana": "23/11 a 27/11/2026", "variacao_4sem": 4.9}, "TO": {"arroba": 381.6, "kg": 25.44, "semana": "23/11 a 27/11/2026", "variacao_4sem": 5.4}}};
