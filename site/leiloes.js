@@ -1,55 +1,6 @@
 // Arquivo gerado por scripts/gerar_dados.py - não edite à mão
-window.LEILOES_ATUALIZADO = "2026-12-07";
+window.LEILOES_ATUALIZADO = "2026-12-08";
 window.LEILOES = [
- {
-  "nome": "Leilão semanal - Brasil Leilões",
-  "data": "2026-12-07",
-  "hora": "",
-  "cidade": "Porangatu",
-  "uf": "GO",
-  "local": "Brasil Leilões",
-  "leiloeira": "Brasil Leilões",
-  "tipo": "",
-  "modalidade": "Presencial",
-  "raca": "",
-  "link": "https://maps.app.goo.gl/Jt48Wp2jd14m2wt77",
-  "fonte": "recinto (dia fixo)",
-  "previsto": true,
-  "lat": -13.439003,
-  "lng": -49.126895
- },
- {
-  "nome": "4º Leilão Virtual Fazenda Império",
-  "data": "2026-12-07",
-  "hora": "19:00",
-  "cidade": "Londrina",
-  "uf": "PR",
-  "local": "Estúdio de transmissão (local da fazenda não informado)",
-  "leiloeira": "Fazenda Império",
-  "tipo": "Geral",
-  "modalidade": "Virtual",
-  "raca": "Nelore",
-  "link": "https://www.nelore.org.br/agenda-de-leiloes/",
-  "fonte": "acnb_nelore, programa_leiloes, canal_do_criador",
-  "lat": -23.304,
-  "lng": -51.1691
- },
- {
-  "nome": "5º Leilão Virtual Tropa Bocaina",
-  "data": "2026-12-07",
-  "hora": "20:00",
-  "cidade": "Uberaba",
-  "uf": "MG",
-  "local": "Transmissão: Canal do Boi",
-  "leiloeira": "FIEL LEILÕES",
-  "tipo": "Geral",
-  "modalidade": "Virtual",
-  "raca": "",
-  "link": "https://arrobaplay.com/leiloes/5-leilao-virtual-tropa-bocaina",
-  "fonte": "canal_do_boi",
-  "lat": -19.7472,
-  "lng": -47.9381
- },
  {
   "nome": "Leilão semanal - Mara Rosa Leilões",
   "data": "2026-12-08",
@@ -68,6 +19,22 @@ window.LEILOES = [
   "lng": -49.086151
  },
  {
+  "nome": "Leilão Super Trinca Nelore Scal",
+  "data": "2026-12-08",
+  "hora": "19:00",
+  "cidade": "Londrina",
+  "uf": "PR",
+  "local": "Transmissão: Canal do Boi",
+  "leiloeira": "Connect Leilões",
+  "tipo": "Geral",
+  "modalidade": "Virtual",
+  "raca": "Nelore",
+  "link": "https://arrobaplay.com/leiloes/leilao-super-trica-nelore-scal",
+  "fonte": "canal_do_boi",
+  "lat": -23.304,
+  "lng": -51.1691
+ },
+ {
   "nome": "1º Leilão Virtual Nelore Xito",
   "data": "2026-12-08",
   "hora": "19:00",
@@ -80,22 +47,6 @@ window.LEILOES = [
   "raca": "Nelore PO",
   "link": "https://programaleiloes.com/agenda/leilao/91813-1-leilao-virtual-nelore-xito",
   "fonte": "programa_leiloes, canal_do_criador",
-  "lat": -23.304,
-  "lng": -51.1691
- },
- {
-  "nome": "Leilão Super Trinca - Nelore Scal",
-  "data": "2026-12-08",
-  "hora": "20:00",
-  "cidade": "Londrina",
-  "uf": "PR",
-  "local": "Transmissão: Canal do Boi",
-  "leiloeira": "Connect Leilões",
-  "tipo": "Geral",
-  "modalidade": "Virtual",
-  "raca": "Nelore",
-  "link": "https://arrobaplay.com/leiloes/leilao-super-trica-nelore-scal",
-  "fonte": "canal_do_boi",
   "lat": -23.304,
   "lng": -51.1691
  },
@@ -147,6 +98,22 @@ window.LEILOES = [
   "fonte": "ln_leiloes",
   "lat": -20.4666,
   "lng": -55.7868
+ },
+ {
+  "nome": "Leilão Super Trinca Nelore Scal",
+  "data": "2026-12-09",
+  "hora": "19:00",
+  "cidade": "Londrina",
+  "uf": "PR",
+  "local": "Transmissão: Canal do Boi",
+  "leiloeira": "Connect Leilões",
+  "tipo": "Geral",
+  "modalidade": "Virtual",
+  "raca": "Nelore",
+  "link": "https://arrobaplay.com/leiloes/leilao-super-trinca-nelore-scal",
+  "fonte": "canal_do_boi",
+  "lat": -23.304,
+  "lng": -51.1691
  },
  {
   "nome": "2° Leilão Elite Essência do Nelore",
@@ -213,22 +180,6 @@ window.LEILOES = [
   "lng": -51.1691
  },
  {
-  "nome": "Leilão Super Trinca - Nelore Scal",
-  "data": "2026-12-09",
-  "hora": "20:00",
-  "cidade": "Londrina",
-  "uf": "PR",
-  "local": "Transmissão: Canal do Boi",
-  "leiloeira": "Connect Leilões",
-  "tipo": "Geral",
-  "modalidade": "Virtual",
-  "raca": "Nelore",
-  "link": "https://arrobaplay.com/leiloes/leilao-super-trinca-nelore-scal",
-  "fonte": "canal_do_boi",
-  "lat": -23.304,
-  "lng": -51.1691
- },
- {
   "nome": "3º Leilão Virtual Schangri - Lá Seleção",
   "data": "2026-12-09",
   "hora": "20:00",
@@ -279,6 +230,22 @@ window.LEILOES = [
   "lng": -48.867818
  },
  {
+  "nome": "Leilão Super Trinca Nelore Scal",
+  "data": "2026-12-10",
+  "hora": "19:00",
+  "cidade": "Londrina",
+  "uf": "PR",
+  "local": "Transmissão: Canal do Boi",
+  "leiloeira": "Connect Leilões",
+  "tipo": "Geral",
+  "modalidade": "Virtual",
+  "raca": "Nelore",
+  "link": "https://arrobaplay.com/leiloes/leilao-super-trinca-nelore-scal-e4e3",
+  "fonte": "canal_do_boi",
+  "lat": -23.304,
+  "lng": -51.1691
+ },
+ {
   "nome": "5° Leilão Nelore Original",
   "data": "2026-12-10",
   "hora": "19:00",
@@ -307,22 +274,6 @@ window.LEILOES = [
   "raca": "",
   "link": "https://programaleiloes.com/agenda/leilao/91910-leilao-maqcampo-1-etapa",
   "fonte": "programa_leiloes",
-  "lat": -23.304,
-  "lng": -51.1691
- },
- {
-  "nome": "Leilão Super Trinca - Nelore Scal",
-  "data": "2026-12-10",
-  "hora": "20:00",
-  "cidade": "Londrina",
-  "uf": "PR",
-  "local": "Transmissão: Canal do Boi",
-  "leiloeira": "Connect Leilões",
-  "tipo": "Geral",
-  "modalidade": "Virtual",
-  "raca": "Nelore",
-  "link": "https://arrobaplay.com/leiloes/leilao-super-trinca-nelore-scal-e4e3",
-  "fonte": "canal_do_boi",
   "lat": -23.304,
   "lng": -51.1691
  },
@@ -534,22 +485,6 @@ window.LEILOES = [
   "fonte": "programa_leiloes",
   "lat": -14.2231,
   "lng": -42.7799
- },
- {
-  "nome": "8° Leilão Giro do Gir",
-  "data": "2026-12-12",
-  "hora": "14:00",
-  "cidade": "Salvador",
-  "uf": "BA",
-  "local": "Transmissão: Remate Web",
-  "leiloeira": "Programa Leilões",
-  "tipo": "Geral",
-  "modalidade": "Transmitido na TV",
-  "raca": "Gir",
-  "link": "https://programaleiloes.com/agenda/leilao/91918-8-leilao-giro-do-gir",
-  "fonte": "programa_leiloes",
-  "lat": -12.9718,
-  "lng": -38.5011
  },
  {
   "nome": "Leilão Novo Tempo Agropecuária",
@@ -1192,6 +1127,23 @@ window.LEILOES = [
   "previsto": true,
   "lat": -14.29474,
   "lng": -49.150588
+ },
+ {
+  "nome": "Leilão semanal - Brasil Leilões",
+  "data": "2027-01-04",
+  "hora": "",
+  "cidade": "Porangatu",
+  "uf": "GO",
+  "local": "Brasil Leilões",
+  "leiloeira": "Brasil Leilões",
+  "tipo": "",
+  "modalidade": "Presencial",
+  "raca": "",
+  "link": "https://maps.app.goo.gl/Jt48Wp2jd14m2wt77",
+  "fonte": "recinto (dia fixo)",
+  "previsto": true,
+  "lat": -13.439003,
+  "lng": -49.126895
  },
  {
   "nome": "578º Leilão Virtual Mb Leilões",
@@ -4266,4 +4218,4 @@ window.RECINTOS = [
   "fonte": "agrodefesa (LAI)"
  }
 ];
-window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-07", "por_uf": {"BA": {"arroba": 397.65, "kg": 26.51, "semana": "30/11 a 04/12/2026", "variacao_4sem": 3.6}, "GO": {"arroba": 384.45, "kg": 25.63, "semana": "30/11 a 04/12/2026", "variacao_4sem": 3.6}, "MG": {"arroba": 387.15, "kg": 25.81, "semana": "30/11 a 04/12/2026", "variacao_4sem": 8.2}, "MS": {"arroba": 385.2, "kg": 25.68, "semana": "23/11 a 27/11/2026", "variacao_4sem": 3.0}, "MT": {"arroba": 372.45, "kg": 24.83, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.9}, "PA": {"arroba": 393.45, "kg": 26.23, "semana": "30/11 a 04/12/2026", "variacao_4sem": 4.3}, "PR": {"arroba": 402.0, "kg": 26.8, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.4}, "SP": {"arroba": 391.35, "kg": 26.09, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.6}, "TO": {"arroba": 391.65, "kg": 26.11, "semana": "30/11 a 04/12/2026", "variacao_4sem": 5.7}}};
+window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-08", "por_uf": {"BA": {"arroba": 397.65, "kg": 26.51, "semana": "30/11 a 04/12/2026", "variacao_4sem": 3.6}, "GO": {"arroba": 384.45, "kg": 25.63, "semana": "30/11 a 04/12/2026", "variacao_4sem": 3.6}, "MG": {"arroba": 387.15, "kg": 25.81, "semana": "30/11 a 04/12/2026", "variacao_4sem": 8.2}, "MS": {"arroba": 385.2, "kg": 25.68, "semana": "23/11 a 27/11/2026", "variacao_4sem": 3.0}, "MT": {"arroba": 372.45, "kg": 24.83, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.9}, "PA": {"arroba": 393.45, "kg": 26.23, "semana": "30/11 a 04/12/2026", "variacao_4sem": 4.3}, "PR": {"arroba": 402.0, "kg": 26.8, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.4}, "SP": {"arroba": 391.35, "kg": 26.09, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.6}, "TO": {"arroba": 391.65, "kg": 26.11, "semana": "30/11 a 04/12/2026", "variacao_4sem": 5.7}}};
