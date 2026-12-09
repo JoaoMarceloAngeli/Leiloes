@@ -1,71 +1,6 @@
 // Arquivo gerado por scripts/gerar_dados.py - não edite à mão
-window.LEILOES_ATUALIZADO = "2026-12-08";
+window.LEILOES_ATUALIZADO = "2026-12-09";
 window.LEILOES = [
- {
-  "nome": "Leilão semanal - Mara Rosa Leilões",
-  "data": "2026-12-08",
-  "hora": "",
-  "cidade": "Mara Rosa",
-  "uf": "GO",
-  "local": "Mara Rosa Leilões",
-  "leiloeira": "Mara Rosa Leilões",
-  "tipo": "",
-  "modalidade": "Presencial",
-  "raca": "",
-  "link": "https://maps.app.goo.gl/yXKs8EtZEYUYeAgj6",
-  "fonte": "recinto (dia fixo)",
-  "previsto": true,
-  "lat": -14.01469,
-  "lng": -49.086151
- },
- {
-  "nome": "Leilão Super Trinca Nelore Scal",
-  "data": "2026-12-08",
-  "hora": "19:00",
-  "cidade": "Londrina",
-  "uf": "PR",
-  "local": "Transmissão: Canal do Boi",
-  "leiloeira": "Connect Leilões",
-  "tipo": "Geral",
-  "modalidade": "Virtual",
-  "raca": "Nelore",
-  "link": "https://arrobaplay.com/leiloes/leilao-super-trica-nelore-scal",
-  "fonte": "canal_do_boi",
-  "lat": -23.304,
-  "lng": -51.1691
- },
- {
-  "nome": "1º Leilão Virtual Nelore Xito",
-  "data": "2026-12-08",
-  "hora": "19:00",
-  "cidade": "Londrina",
-  "uf": "PR",
-  "local": "Estúdio de transmissão (local da fazenda não informado)",
-  "leiloeira": "Programa Leilões",
-  "tipo": "Elite",
-  "modalidade": "Virtual",
-  "raca": "Nelore PO",
-  "link": "https://programaleiloes.com/agenda/leilao/91813-1-leilao-virtual-nelore-xito",
-  "fonte": "programa_leiloes, canal_do_criador",
-  "lat": -23.304,
-  "lng": -51.1691
- },
- {
-  "nome": "2º Leilão Virtual Matrizes Mato Verde",
-  "data": "2026-12-08",
-  "hora": "20:00",
-  "cidade": "Londrina",
-  "uf": "PR",
-  "local": "Estúdio de transmissão (local da fazenda não informado)",
-  "leiloeira": "Programa Leilões",
-  "tipo": "Matrizes",
-  "modalidade": "Virtual",
-  "raca": "Nelore PO",
-  "link": "https://programaleiloes.com/agenda/leilao/91814-2-leilao-virtual-matrizes-mato-verde",
-  "fonte": "programa_leiloes",
-  "lat": -23.304,
-  "lng": -51.1691
- },
  {
   "nome": "Leilão semanal - Sindicato Rural de Porangatu",
   "data": "2026-12-09",
@@ -82,22 +17,6 @@ window.LEILOES = [
   "previsto": true,
   "lat": -13.443501,
   "lng": -49.140695
- },
- {
-  "nome": "Leilão Virtual Gado de Corte 09-12-2026 16h",
-  "data": "2026-12-09",
-  "hora": "16:00",
-  "cidade": "Aquidauana",
-  "uf": "MS",
-  "local": "Sede LN Leilões (leilão virtual)",
-  "leiloeira": "LN Leilões",
-  "tipo": "Corte",
-  "modalidade": "Virtual",
-  "raca": "",
-  "link": "https://www.lnleiloes.com.br/leilao-detalhes/1100",
-  "fonte": "ln_leiloes",
-  "lat": -20.4666,
-  "lng": -55.7868
  },
  {
   "nome": "Leilão Super Trinca Nelore Scal",
@@ -130,22 +49,6 @@ window.LEILOES = [
   "fonte": "programa_leiloes",
   "lat": -5.09194,
   "lng": -42.8034
- },
- {
-  "nome": "Leilão Gran Reserva Tradição Azul",
-  "data": "2026-12-09",
-  "hora": "19:00",
-  "cidade": "Londrina",
-  "uf": "PR",
-  "local": "Estúdio de transmissão (local da fazenda não informado)",
-  "leiloeira": "Programa Leilões",
-  "tipo": "Geral",
-  "modalidade": "Virtual",
-  "raca": "Angus - Brangus - Ultrablack",
-  "link": "https://programaleiloes.com/agenda/leilao/91863-leilao-gran-reserva-tradicao-azul",
-  "fonte": "programa_leiloes",
-  "lat": -23.304,
-  "lng": -51.1691
  },
  {
   "nome": "Leilão Agropecuária Badajós",
@@ -191,6 +94,22 @@ window.LEILOES = [
   "modalidade": "Virtual",
   "raca": "Nelore PO",
   "link": "https://programaleiloes.com/agenda/leilao/91816-3-leilao-virtual-schangri-la-selecao",
+  "fonte": "programa_leiloes",
+  "lat": -23.304,
+  "lng": -51.1691
+ },
+ {
+  "nome": "Leilão Gran Reserva Tradição Azul",
+  "data": "2026-12-09",
+  "hora": "20:00",
+  "cidade": "Londrina",
+  "uf": "PR",
+  "local": "Estúdio de transmissão (local da fazenda não informado)",
+  "leiloeira": "Programa Leilões",
+  "tipo": "Geral",
+  "modalidade": "Virtual",
+  "raca": "Angus - Brangus - Ultrablack",
+  "link": "https://programaleiloes.com/agenda/leilao/91863-leilao-gran-reserva-tradicao-azul",
   "fonte": "programa_leiloes",
   "lat": -23.304,
   "lng": -51.1691
@@ -432,7 +351,7 @@ window.LEILOES = [
   "leiloeira": "Programa Leilões",
   "tipo": "Elite",
   "modalidade": "Virtual",
-  "raca": "Nelore PO",
+  "raca": "Nelore PO - Sindi PO - Nelore Pintado PO",
   "link": "https://programaleiloes.com/agenda/leilao/91820-22-leilao-virtual-nelore-ceia-2026",
   "fonte": "programa_leiloes",
   "lat": -23.304,
@@ -680,22 +599,6 @@ window.LEILOES = [
   "lng": -51.1691
  },
  {
-  "nome": "Leilão Virtual Nelore Ibaneis",
-  "data": "2026-12-14",
-  "hora": "19:00",
-  "cidade": "Londrina",
-  "uf": "PR",
-  "local": "Estúdio de transmissão (local da fazenda não informado)",
-  "leiloeira": "Programa Leilões",
-  "tipo": "Elite",
-  "modalidade": "Virtual",
-  "raca": "Nelore PO",
-  "link": "https://programaleiloes.com/agenda/leilao/91829-leilao-virtual-nelore-ibaneis",
-  "fonte": "programa_leiloes, canal_do_criador",
-  "lat": -23.304,
-  "lng": -51.1691
- },
- {
   "nome": "Leilão semanal - Mara Rosa Leilões",
   "data": "2026-12-15",
   "hora": "",
@@ -727,22 +630,6 @@ window.LEILOES = [
   "fonte": "canal_do_boi",
   "lat": -15.601,
   "lng": -56.0974
- },
- {
-  "nome": "Leilão Virtual Nelore Ibaneis.",
-  "data": "2026-12-15",
-  "hora": "19:00",
-  "cidade": "Londrina",
-  "uf": "PR",
-  "local": "Estúdio de transmissão (local da fazenda não informado)",
-  "leiloeira": "Programa Leilões",
-  "tipo": "Elite",
-  "modalidade": "Virtual",
-  "raca": "Nelore PO",
-  "link": "https://programaleiloes.com/agenda/leilao/91831-leilao-virtual-nelore-ibaneis",
-  "fonte": "programa_leiloes, canal_do_criador",
-  "lat": -23.304,
-  "lng": -51.1691
  },
  {
   "nome": "1º Leilão Virtual Matrizes do Futuro - Bezerras e Novilhas",
@@ -1144,6 +1031,23 @@ window.LEILOES = [
   "previsto": true,
   "lat": -13.439003,
   "lng": -49.126895
+ },
+ {
+  "nome": "Leilão semanal - Mara Rosa Leilões",
+  "data": "2027-01-05",
+  "hora": "",
+  "cidade": "Mara Rosa",
+  "uf": "GO",
+  "local": "Mara Rosa Leilões",
+  "leiloeira": "Mara Rosa Leilões",
+  "tipo": "",
+  "modalidade": "Presencial",
+  "raca": "",
+  "link": "https://maps.app.goo.gl/yXKs8EtZEYUYeAgj6",
+  "fonte": "recinto (dia fixo)",
+  "previsto": true,
+  "lat": -14.01469,
+  "lng": -49.086151
  },
  {
   "nome": "578º Leilão Virtual Mb Leilões",
@@ -4218,4 +4122,4 @@ window.RECINTOS = [
   "fonte": "agrodefesa (LAI)"
  }
 ];
-window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-08", "por_uf": {"BA": {"arroba": 397.65, "kg": 26.51, "semana": "30/11 a 04/12/2026", "variacao_4sem": 3.6}, "GO": {"arroba": 384.45, "kg": 25.63, "semana": "30/11 a 04/12/2026", "variacao_4sem": 3.6}, "MG": {"arroba": 387.15, "kg": 25.81, "semana": "30/11 a 04/12/2026", "variacao_4sem": 8.2}, "MS": {"arroba": 385.2, "kg": 25.68, "semana": "23/11 a 27/11/2026", "variacao_4sem": 3.0}, "MT": {"arroba": 372.45, "kg": 24.83, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.9}, "PA": {"arroba": 393.45, "kg": 26.23, "semana": "30/11 a 04/12/2026", "variacao_4sem": 4.3}, "PR": {"arroba": 402.0, "kg": 26.8, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.4}, "SP": {"arroba": 391.35, "kg": 26.09, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.6}, "TO": {"arroba": 391.65, "kg": 26.11, "semana": "30/11 a 04/12/2026", "variacao_4sem": 5.7}}};
+window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-09", "por_uf": {"BA": {"arroba": 397.65, "kg": 26.51, "semana": "30/11 a 04/12/2026", "variacao_4sem": 3.6}, "GO": {"arroba": 384.45, "kg": 25.63, "semana": "30/11 a 04/12/2026", "variacao_4sem": 3.6}, "MG": {"arroba": 387.15, "kg": 25.81, "semana": "30/11 a 04/12/2026", "variacao_4sem": 8.2}, "MS": {"arroba": 385.2, "kg": 25.68, "semana": "23/11 a 27/11/2026", "variacao_4sem": 3.0}, "MT": {"arroba": 372.45, "kg": 24.83, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.9}, "PA": {"arroba": 393.45, "kg": 26.23, "semana": "30/11 a 04/12/2026", "variacao_4sem": 4.3}, "PR": {"arroba": 402.0, "kg": 26.8, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.4}, "SP": {"arroba": 391.35, "kg": 26.09, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.6}, "TO": {"arroba": 391.65, "kg": 26.11, "semana": "30/11 a 04/12/2026", "variacao_4sem": 5.7}}};
