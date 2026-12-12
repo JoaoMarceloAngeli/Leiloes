@@ -1,6 +1,6 @@
 {
  "fonte": "Conab - preço recebido pelo produtor (boi gordo)",
- "baixado_em": "2026-12-09",
+ "baixado_em": "2026-12-12",
  "por_uf": {
   "BA": {
    "arroba": 397.65,
@@ -21,10 +21,10 @@
    "variacao_4sem": 8.2
   },
   "MS": {
-   "arroba": 385.2,
-   "kg": 25.68,
-   "semana": "23/11 a 27/11/2026",
-   "variacao_4sem": 3.0
+   "arroba": 385.5,
+   "kg": 25.7,
+   "semana": "30/11 a 04/12/2026",
+   "variacao_4sem": 2.1
   },
   "MT": {
    "arroba": 372.45,

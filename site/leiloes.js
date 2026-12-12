@@ -1,103 +1,6 @@
 // Arquivo gerado por scripts/gerar_dados.py - não edite à mão
-window.LEILOES_ATUALIZADO = "2026-12-11";
+window.LEILOES_ATUALIZADO = "2026-12-12";
 window.LEILOES = [
- {
-  "nome": "Leilão semanal - Bambu Leilões",
-  "data": "2026-12-11",
-  "hora": "",
-  "cidade": "Campinorte",
-  "uf": "GO",
-  "local": "Bambu Leilões",
-  "leiloeira": "Bambu Leilões",
-  "tipo": "",
-  "modalidade": "Presencial",
-  "raca": "",
-  "link": "https://maps.app.goo.gl/XLkT73SYQnRxAddk7",
-  "fonte": "recinto (dia fixo)",
-  "previsto": true,
-  "lat": -14.29474,
-  "lng": -49.150588
- },
- {
-  "nome": "9ª Edição Leilão Virtual Oferta do Dia",
-  "data": "2026-12-11",
-  "hora": "18:00",
-  "cidade": "Cuiabá",
-  "uf": "MT",
-  "local": "Transmissão: Remate Web Plus",
-  "leiloeira": "Programa Leilões",
-  "tipo": "Corte",
-  "modalidade": "Virtual",
-  "raca": "",
-  "link": "https://programaleiloes.com/agenda/leilao/91916-9-edicao-leilao-virtual-oferta-do-dia",
-  "fonte": "programa_leiloes",
-  "lat": -15.601,
-  "lng": -56.0974
- },
- {
-  "nome": "Leilão Amadas Eao",
-  "data": "2026-12-11",
-  "hora": "19:00",
-  "cidade": "Salvador",
-  "uf": "BA",
-  "local": "Transmissão: Canal do Boi",
-  "leiloeira": "BULA REMATES",
-  "tipo": "Geral",
-  "modalidade": "Presencial + TV",
-  "raca": "",
-  "link": "https://arrobaplay.com/leiloes/leilao-amadas-eao-f7d3",
-  "fonte": "canal_do_boi",
-  "lat": -12.9718,
-  "lng": -38.5011
- },
- {
-  "nome": "10º Leilão Jóias da Raça Nelore",
-  "data": "2026-12-11",
-  "hora": "19:00",
-  "cidade": "Teresina",
-  "uf": "PI",
-  "local": "Transmissão: Remate Web",
-  "leiloeira": "Programa Leilões",
-  "tipo": "Elite",
-  "modalidade": "Transmitido na TV",
-  "raca": "Nelore PO",
-  "link": "https://programaleiloes.com/agenda/leilao/91822-10-leilao-joias-da-raca-nelore",
-  "fonte": "programa_leiloes",
-  "lat": -5.09194,
-  "lng": -42.8034
- },
- {
-  "nome": "Leilão Maqcampo - 2ª Etapa",
-  "data": "2026-12-11",
-  "hora": "19:30",
-  "cidade": "Londrina",
-  "uf": "PR",
-  "local": "Estúdio de transmissão (local da fazenda não informado)",
-  "leiloeira": "Programa Leilões",
-  "tipo": "Geral",
-  "modalidade": "Virtual",
-  "raca": "",
-  "link": "https://programaleiloes.com/agenda/leilao/91911-leilao-maqcampo-2-etapa",
-  "fonte": "programa_leiloes",
-  "lat": -23.304,
-  "lng": -51.1691
- },
- {
-  "nome": "Leilão Pintado Fest 2026",
-  "data": "2026-12-11",
-  "hora": "20:00",
-  "cidade": "Londrina",
-  "uf": "PR",
-  "local": "Estúdio de transmissão (local da fazenda não informado)",
-  "leiloeira": "Programa Leilões",
-  "tipo": "Geral",
-  "modalidade": "Virtual",
-  "raca": "Nelore Pintado",
-  "link": "https://programaleiloes.com/agenda/leilao/91819-leilao-pintado-fest-2026",
-  "fonte": "programa_leiloes",
-  "lat": -23.304,
-  "lng": -51.1691
- },
  {
   "nome": "2° Shopping Nelore SM & Convidados",
   "data": "2026-12-12",
@@ -273,6 +176,22 @@ window.LEILOES = [
   "fonte": "programa_leiloes",
   "lat": -23.304,
   "lng": -51.1691
+ },
+ {
+  "nome": "Leilão Virtual Mercado do Leite",
+  "data": "2026-12-13",
+  "hora": "10:00",
+  "cidade": "Campo Belo",
+  "uf": "MG",
+  "local": "Transmissão: AgroCanal",
+  "leiloeira": "Aliança Agronegócio",
+  "tipo": "Leite",
+  "modalidade": "Virtual",
+  "raca": "",
+  "link": "https://arrobaplay.com/leiloes/leilao-mercado-do-leite-ec32",
+  "fonte": "canal_do_boi",
+  "lat": -20.8932,
+  "lng": -45.2699
  },
  {
   "nome": "576º Leilão Virtual Mb Leilões",
@@ -920,6 +839,23 @@ window.LEILOES = [
   "previsto": true,
   "lat": -13.653724,
   "lng": -48.867818
+ },
+ {
+  "nome": "Leilão semanal - Bambu Leilões",
+  "data": "2027-01-08",
+  "hora": "",
+  "cidade": "Campinorte",
+  "uf": "GO",
+  "local": "Bambu Leilões",
+  "leiloeira": "Bambu Leilões",
+  "tipo": "",
+  "modalidade": "Presencial",
+  "raca": "",
+  "link": "https://maps.app.goo.gl/XLkT73SYQnRxAddk7",
+  "fonte": "recinto (dia fixo)",
+  "previsto": true,
+  "lat": -14.29474,
+  "lng": -49.150588
  },
  {
   "nome": "578º Leilão Virtual Mb Leilões",
@@ -3994,4 +3930,4 @@ window.RECINTOS = [
   "fonte": "agrodefesa (LAI)"
  }
 ];
-window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-09", "por_uf": {"BA": {"arroba": 397.65, "kg": 26.51, "semana": "30/11 a 04/12/2026", "variacao_4sem": 3.6}, "GO": {"arroba": 384.45, "kg": 25.63, "semana": "30/11 a 04/12/2026", "variacao_4sem": 3.6}, "MG": {"arroba": 387.15, "kg": 25.81, "semana": "30/11 a 04/12/2026", "variacao_4sem": 8.2}, "MS": {"arroba": 385.2, "kg": 25.68, "semana": "23/11 a 27/11/2026", "variacao_4sem": 3.0}, "MT": {"arroba": 372.45, "kg": 24.83, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.9}, "PA": {"arroba": 393.45, "kg": 26.23, "semana": "30/11 a 04/12/2026", "variacao_4sem": 4.3}, "PR": {"arroba": 402.0, "kg": 26.8, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.4}, "SP": {"arroba": 391.35, "kg": 26.09, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.6}, "TO": {"arroba": 391.65, "kg": 26.11, "semana": "30/11 a 04/12/2026", "variacao_4sem": 5.7}}};
+window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-12", "por_uf": {"BA": {"arroba": 397.65, "kg": 26.51, "semana": "30/11 a 04/12/2026", "variacao_4sem": 3.6}, "GO": {"arroba": 384.45, "kg": 25.63, "semana": "30/11 a 04/12/2026", "variacao_4sem": 3.6}, "MG": {"arroba": 387.15, "kg": 25.81, "semana": "30/11 a 04/12/2026", "variacao_4sem": 8.2}, "MS": {"arroba": 385.5, "kg": 25.7, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.1}, "MT": {"arroba": 372.45, "kg": 24.83, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.9}, "PA": {"arroba": 393.45, "kg": 26.23, "semana": "30/11 a 04/12/2026", "variacao_4sem": 4.3}, "PR": {"arroba": 402.0, "kg": 26.8, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.4}, "SP": {"arroba": 391.35, "kg": 26.09, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.6}, "TO": {"arroba": 391.65, "kg": 26.11, "semana": "30/11 a 04/12/2026", "variacao_4sem": 5.7}}};
