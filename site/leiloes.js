@@ -1,71 +1,6 @@
 // Arquivo gerado por scripts/gerar_dados.py - não edite à mão
-window.LEILOES_ATUALIZADO = "2026-12-14";
+window.LEILOES_ATUALIZADO = "2026-12-15";
 window.LEILOES = [
- {
-  "nome": "Leilão semanal - Brasil Leilões",
-  "data": "2026-12-14",
-  "hora": "",
-  "cidade": "Porangatu",
-  "uf": "GO",
-  "local": "Brasil Leilões",
-  "leiloeira": "Brasil Leilões",
-  "tipo": "",
-  "modalidade": "Presencial",
-  "raca": "",
-  "link": "https://maps.app.goo.gl/Jt48Wp2jd14m2wt77",
-  "fonte": "recinto (dia fixo)",
-  "previsto": true,
-  "lat": -13.439003,
-  "lng": -49.126895
- },
- {
-  "nome": "Leilão do Patrão 14-12-2026 16h",
-  "data": "2026-12-14",
-  "hora": "16:00",
-  "cidade": "Aquidauana",
-  "uf": "MS",
-  "local": "Sede LN Leilões (leilão virtual)",
-  "leiloeira": "LN Leilões",
-  "tipo": "Geral",
-  "modalidade": "Presencial",
-  "raca": "",
-  "link": "https://www.lnleiloes.com.br/leilao-detalhes/1104",
-  "fonte": "ln_leiloes",
-  "lat": -20.4666,
-  "lng": -55.7868
- },
- {
-  "nome": "Leilão Confraternização 2026 - Leilão Virtual Qualidade Total",
-  "data": "2026-12-14",
-  "hora": "17:00",
-  "cidade": "Araçatuba",
-  "uf": "SP",
-  "local": "Vila das Carnes",
-  "leiloeira": "Central Leilões",
-  "tipo": "Corte",
-  "modalidade": "Virtual",
-  "raca": "",
-  "link": "https://www.centralleiloes.com.br/leilao-2642-leilao-confraternizacao-2026--leilao-virtual-qualidade-total",
-  "fonte": "central_leiloes, canal_do_boi",
-  "lat": -21.2076,
-  "lng": -50.4401
- },
- {
-  "nome": "8° Leilão Virtual Nelore Edap - Matrizes",
-  "data": "2026-12-14",
-  "hora": "19:00",
-  "cidade": "Londrina",
-  "uf": "PR",
-  "local": "Estúdio de transmissão (local da fazenda não informado)",
-  "leiloeira": "Programa Leilões",
-  "tipo": "Matrizes",
-  "modalidade": "Virtual",
-  "raca": "Nelore PO",
-  "link": "https://programaleiloes.com/agenda/leilao/91830-8-leilao-virtual-nelore-edap-matrizes",
-  "fonte": "programa_leiloes",
-  "lat": -23.304,
-  "lng": -51.1691
- },
  {
   "nome": "Leilão semanal - Mara Rosa Leilões",
   "data": "2026-12-15",
@@ -232,6 +167,22 @@ window.LEILOES = [
   "lng": -49.150588
  },
  {
+  "nome": "8° Leilão Giro do Gir",
+  "data": "2026-12-19",
+  "hora": "09:00",
+  "cidade": "Salvador",
+  "uf": "BA",
+  "local": "Transmissão: Remate Web",
+  "leiloeira": "Programa Leilões",
+  "tipo": "Geral",
+  "modalidade": "Transmitido na TV",
+  "raca": "Gir",
+  "link": "https://programaleiloes.com/agenda/leilao/91944-8-leilao-giro-do-gir",
+  "fonte": "programa_leiloes",
+  "lat": -12.9718,
+  "lng": -38.5011
+ },
+ {
   "nome": "Inauguração do Instituto Transbordar",
   "data": "2026-12-19",
   "hora": "09:00",
@@ -246,6 +197,22 @@ window.LEILOES = [
   "fonte": "programa_leiloes",
   "lat": -23.304,
   "lng": -51.1691
+ },
+ {
+  "nome": "Leilão Virtual Mercado do Leite",
+  "data": "2026-12-20",
+  "hora": "10:00",
+  "cidade": "Campo Belo",
+  "uf": "MG",
+  "local": "Transmissão: AgroCanal",
+  "leiloeira": "Aliança Agronegócio",
+  "tipo": "Leite",
+  "modalidade": "Virtual",
+  "raca": "",
+  "link": "https://arrobaplay.com/leiloes/leilao-virtual-mercado-do-leite-0f4d",
+  "fonte": "canal_do_boi",
+  "lat": -20.8932,
+  "lng": -45.2699
  },
  {
   "nome": "577º Leilão Virtual Mb Leilões",
@@ -618,6 +585,23 @@ window.LEILOES = [
   "lng": -56.0974
  },
  {
+  "nome": "Leilão semanal - Brasil Leilões",
+  "data": "2027-01-11",
+  "hora": "",
+  "cidade": "Porangatu",
+  "uf": "GO",
+  "local": "Brasil Leilões",
+  "leiloeira": "Brasil Leilões",
+  "tipo": "",
+  "modalidade": "Presencial",
+  "raca": "",
+  "link": "https://maps.app.goo.gl/Jt48Wp2jd14m2wt77",
+  "fonte": "recinto (dia fixo)",
+  "previsto": true,
+  "lat": -13.439003,
+  "lng": -49.126895
+ },
+ {
   "nome": "579º Leilão Virtual Mb Leilões",
   "data": "2027-01-17",
   "hora": "10:00",
@@ -666,6 +650,38 @@ window.LEILOES = [
   "lng": -56.4836
  },
  {
+  "nome": "Leilão Nelore Zoller 2027",
+  "data": "2027-01-29",
+  "hora": "19:00",
+  "cidade": "Campo Grande",
+  "uf": "MS",
+  "local": "Fazenda Realeza",
+  "leiloeira": "Agro Zoller",
+  "tipo": "Geral",
+  "modalidade": "Presencial",
+  "raca": "Nelore",
+  "link": "https://www.nelore.org.br/agenda-de-leiloes/",
+  "fonte": "acnb_nelore",
+  "lat": -20.4486,
+  "lng": -54.6295
+ },
+ {
+  "nome": "Leilão Nelore Zoller 2027",
+  "data": "2027-01-30",
+  "hora": "19:00",
+  "cidade": "Campo Grande",
+  "uf": "MS",
+  "local": "Fazenda Realeza",
+  "leiloeira": "Agro Zoller",
+  "tipo": "Geral",
+  "modalidade": "Presencial",
+  "raca": "Nelore",
+  "link": "https://www.nelore.org.br/agenda-de-leiloes/",
+  "fonte": "acnb_nelore",
+  "lat": -20.4486,
+  "lng": -54.6295
+ },
+ {
   "nome": "581º Leilão Virtual Mb Leilões",
   "data": "2027-01-31",
   "hora": "10:00",
@@ -680,6 +696,22 @@ window.LEILOES = [
   "fonte": "canal_do_boi",
   "lat": -15.601,
   "lng": -56.0974
+ },
+ {
+  "nome": "Leilão Nelore Zoller 2027",
+  "data": "2027-01-31",
+  "hora": "12:00",
+  "cidade": "Campo Grande",
+  "uf": "MS",
+  "local": "Fazenda Realeza",
+  "leiloeira": "Agro Zoller",
+  "tipo": "Geral",
+  "modalidade": "Presencial",
+  "raca": "Nelore",
+  "link": "https://www.nelore.org.br/agenda-de-leiloes/",
+  "fonte": "acnb_nelore",
+  "lat": -20.4486,
+  "lng": -54.6295
  }
 ];
 window.RECINTOS = [
