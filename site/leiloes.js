@@ -19,22 +19,6 @@ window.LEILOES = [
   "lng": -49.140695
  },
  {
-  "nome": "Leilão Virtual Gado de Corte 16-12-2026 16h",
-  "data": "2026-12-16",
-  "hora": "16:00",
-  "cidade": "Aquidauana",
-  "uf": "MS",
-  "local": "Sede LN Leilões (leilão virtual)",
-  "leiloeira": "LN Leilões",
-  "tipo": "Corte",
-  "modalidade": "Virtual",
-  "raca": "",
-  "link": "https://www.lnleiloes.com.br/leilao-detalhes/1103",
-  "fonte": "ln_leiloes",
-  "lat": -20.4666,
-  "lng": -55.7868
- },
- {
   "nome": "9° Leilão Virtual Nelore Edap - Reprodutores",
   "data": "2026-12-16",
   "hora": "19:00",
@@ -586,6 +570,22 @@ window.LEILOES = [
   "lng": -56.0974
  },
  {
+  "nome": "Leilão Virtual Abriu A Porteira",
+  "data": "2027-01-17",
+  "hora": "14:00",
+  "cidade": "Sinop",
+  "uf": "MT",
+  "local": "Transmissão: Canal do Boi",
+  "leiloeira": "Ricardo Nicolau Leilões",
+  "tipo": "Geral",
+  "modalidade": "Virtual",
+  "raca": "",
+  "link": "https://arrobaplay.com/leiloes/leilao-virtual-abriu-a-porteira",
+  "fonte": "canal_do_boi",
+  "lat": -11.8604,
+  "lng": -55.5091
+ },
+ {
   "nome": "580º Leilão Virtual Mb Leilões",
   "data": "2027-01-24",
   "hora": "10:00",
@@ -728,6 +728,22 @@ window.LEILOES = [
   "fonte": "acnb_nelore",
   "lat": -20.4486,
   "lng": -54.6295
+ },
+ {
+  "nome": "Leilão Virtual Netão + Convidados",
+  "data": "2027-01-31",
+  "hora": "14:00",
+  "cidade": "Sinop",
+  "uf": "MT",
+  "local": "Transmissão: AgroCanal",
+  "leiloeira": "Ricardo Nicolau Leilões",
+  "tipo": "Geral",
+  "modalidade": "Virtual",
+  "raca": "",
+  "link": "https://arrobaplay.com/leiloes/leilao-virtual-netao-convidados",
+  "fonte": "canal_do_boi",
+  "lat": -11.8604,
+  "lng": -55.5091
  }
 ];
 window.RECINTOS = [
@@ -3722,4 +3738,4 @@ window.RECINTOS = [
   "fonte": "agrodefesa (LAI)"
  }
 ];
-window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-14", "por_uf": {"BA": {"arroba": 397.65, "kg": 26.51, "semana": "07/12 a 11/12/2026", "variacao_4sem": 2.8}, "GO": {"arroba": 385.8, "kg": 25.72, "semana": "07/12 a 11/12/2026", "variacao_4sem": 2.8}, "MG": {"arroba": 390.6, "kg": 26.04, "semana": "07/12 a 11/12/2026", "variacao_4sem": 4.4}, "MS": {"arroba": 385.5, "kg": 25.7, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.1}, "MT": {"arroba": 370.2, "kg": 24.68, "semana": "07/12 a 11/12/2026", "variacao_4sem": 0.9}, "PA": {"arroba": 396.6, "kg": 26.44, "semana": "07/12 a 11/12/2026", "variacao_4sem": 4.8}, "PR": {"arroba": 402.0, "kg": 26.8, "semana": "07/12 a 11/12/2026", "variacao_4sem": 1.8}, "SP": {"arroba": 391.05, "kg": 26.07, "semana": "07/12 a 11/12/2026", "variacao_4sem": 0.3}, "TO": {"arroba": 391.65, "kg": 26.11, "semana": "07/12 a 11/12/2026", "variacao_4sem": 5.6}}};
+window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-16", "por_uf": {"BA": {"arroba": 397.65, "kg": 26.51, "semana": "07/12 a 11/12/2026", "variacao_4sem": 2.8}, "GO": {"arroba": 385.8, "kg": 25.72, "semana": "07/12 a 11/12/2026", "variacao_4sem": 2.8}, "MG": {"arroba": 390.6, "kg": 26.04, "semana": "07/12 a 11/12/2026", "variacao_4sem": 4.4}, "MS": {"arroba": 385.5, "kg": 25.7, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.1}, "MT": {"arroba": 370.2, "kg": 24.68, "semana": "07/12 a 11/12/2026", "variacao_4sem": 0.9}, "PA": {"arroba": 396.6, "kg": 26.44, "semana": "07/12 a 11/12/2026", "variacao_4sem": 4.8}, "PR": {"arroba": 402.0, "kg": 26.8, "semana": "07/12 a 11/12/2026", "variacao_4sem": 1.8}, "SP": {"arroba": 391.05, "kg": 26.07, "semana": "07/12 a 11/12/2026", "variacao_4sem": 0.3}, "TO": {"arroba": 391.65, "kg": 26.11, "semana": "07/12 a 11/12/2026", "variacao_4sem": 5.6}}};
