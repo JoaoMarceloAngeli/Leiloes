@@ -1,39 +1,6 @@
 // Arquivo gerado por scripts/gerar_dados.py - não edite à mão
-window.LEILOES_ATUALIZADO = "2026-12-16";
+window.LEILOES_ATUALIZADO = "2026-12-17";
 window.LEILOES = [
- {
-  "nome": "Leilão semanal - Sindicato Rural de Porangatu",
-  "data": "2026-12-16",
-  "hora": "",
-  "cidade": "Porangatu",
-  "uf": "GO",
-  "local": "Parque de Exposições Agropecuárias Hilton Monteiro da Rocha",
-  "leiloeira": "Sindicato Rural de Porangatu",
-  "tipo": "",
-  "modalidade": "Presencial",
-  "raca": "",
-  "link": "https://maps.app.goo.gl/WwFzUXauDNWgKEea8",
-  "fonte": "recinto (dia fixo)",
-  "previsto": true,
-  "lat": -13.443501,
-  "lng": -49.140695
- },
- {
-  "nome": "9° Leilão Virtual Nelore Edap - Reprodutores",
-  "data": "2026-12-16",
-  "hora": "19:00",
-  "cidade": "Londrina",
-  "uf": "PR",
-  "local": "Estúdio de transmissão (local da fazenda não informado)",
-  "leiloeira": "Programa Leilões",
-  "tipo": "Reprodutores",
-  "modalidade": "Virtual",
-  "raca": "Nelore PO",
-  "link": "https://programaleiloes.com/agenda/leilao/91834-9-leilao-virtual-nelore-edap-reprodutores",
-  "fonte": "programa_leiloes",
-  "lat": -23.304,
-  "lng": -51.1691
- },
  {
   "nome": "Leilão semanal - Casa Branca Leilões",
   "data": "2026-12-17",
@@ -520,6 +487,22 @@ window.LEILOES = [
   "lng": -56.0974
  },
  {
+  "nome": "Leilão Leiloboi Virtual de Corte",
+  "data": "2027-01-10",
+  "hora": "17:00",
+  "cidade": "Campo Grande",
+  "uf": "MS",
+  "local": "Virtual - Sede Leiloboi Em Campo Grande/ms",
+  "leiloeira": "Leiloboi",
+  "tipo": "Corte",
+  "modalidade": "Virtual",
+  "raca": "",
+  "link": "https://leiloboi.com/leiloes/leilao-leiloboi-virtual-de-corte-4078",
+  "fonte": "leiloboi",
+  "lat": -20.4486,
+  "lng": -54.6295
+ },
+ {
   "nome": "Leilão semanal - Brasil Leilões",
   "data": "2027-01-11",
   "hora": "",
@@ -554,6 +537,23 @@ window.LEILOES = [
   "lng": -49.086151
  },
  {
+  "nome": "Leilão semanal - Sindicato Rural de Porangatu",
+  "data": "2027-01-13",
+  "hora": "",
+  "cidade": "Porangatu",
+  "uf": "GO",
+  "local": "Parque de Exposições Agropecuárias Hilton Monteiro da Rocha",
+  "leiloeira": "Sindicato Rural de Porangatu",
+  "tipo": "",
+  "modalidade": "Presencial",
+  "raca": "",
+  "link": "https://maps.app.goo.gl/WwFzUXauDNWgKEea8",
+  "fonte": "recinto (dia fixo)",
+  "previsto": true,
+  "lat": -13.443501,
+  "lng": -49.140695
+ },
+ {
   "nome": "579º Leilão Virtual Mb Leilões",
   "data": "2027-01-17",
   "hora": "10:00",
@@ -586,6 +586,22 @@ window.LEILOES = [
   "lng": -55.5091
  },
  {
+  "nome": "Leilão Leiloboi Virtual de Corte",
+  "data": "2027-01-17",
+  "hora": "17:00",
+  "cidade": "Campo Grande",
+  "uf": "MS",
+  "local": "Virtual - Sede Leiloboi Em Campo Grande/ms",
+  "leiloeira": "Leiloboi",
+  "tipo": "Corte",
+  "modalidade": "Virtual",
+  "raca": "",
+  "link": "https://leiloboi.com/leiloes/leilao-leiloboi-virtual-de-corte-4079",
+  "fonte": "leiloboi",
+  "lat": -20.4486,
+  "lng": -54.6295
+ },
+ {
   "nome": "580º Leilão Virtual Mb Leilões",
   "data": "2027-01-24",
   "hora": "10:00",
@@ -616,6 +632,22 @@ window.LEILOES = [
   "fonte": "canal_do_boi",
   "lat": -21.1261,
   "lng": -56.4836
+ },
+ {
+  "nome": "Leilão Leiloboi Virtual de Corte",
+  "data": "2027-01-24",
+  "hora": "17:00",
+  "cidade": "Campo Grande",
+  "uf": "MS",
+  "local": "Virtual - Sede Leiloboi Em Campo Grande/ms",
+  "leiloeira": "Leiloboi",
+  "tipo": "Corte",
+  "modalidade": "Virtual",
+  "raca": "",
+  "link": "https://leiloboi.com/leiloes/leilao-leiloboi-virtual-de-corte-4080",
+  "fonte": "leiloboi",
+  "lat": -20.4486,
+  "lng": -54.6295
  },
  {
   "nome": "Leilão Boitel São Pedro",
@@ -682,6 +714,22 @@ window.LEILOES = [
   "lng": -54.6295
  },
  {
+  "nome": "162º Leilão Fazenda Novo Horizonte",
+  "data": "2027-01-30",
+  "hora": "12:00",
+  "cidade": "Corumbá",
+  "uf": "MS",
+  "local": "Fazenda Novo Horizonte - Curva do Leque - Corumbá/ms",
+  "leiloeira": "Leiloboi",
+  "tipo": "Corte",
+  "modalidade": "Presencial",
+  "raca": "",
+  "link": "https://leiloboi.com/leiloes/162-leilao-fazenda-novo-horizonte-4082",
+  "fonte": "leiloboi",
+  "lat": -19.0077,
+  "lng": -57.651
+ },
+ {
   "nome": "Leilão Nelore Zoller 2027",
   "data": "2027-01-30",
   "hora": "19:00",
@@ -744,6 +792,22 @@ window.LEILOES = [
   "fonte": "canal_do_boi",
   "lat": -11.8604,
   "lng": -55.5091
+ },
+ {
+  "nome": "Leilão Leiloboi Virtual de Corte",
+  "data": "2027-01-31",
+  "hora": "17:00",
+  "cidade": "Campo Grande",
+  "uf": "MS",
+  "local": "Virtual - Sede Leiloboi Em Campo Grande/ms",
+  "leiloeira": "Leiloboi",
+  "tipo": "Corte",
+  "modalidade": "Virtual",
+  "raca": "",
+  "link": "https://leiloboi.com/leiloes/leilao-leiloboi-virtual-de-corte-4081",
+  "fonte": "leiloboi",
+  "lat": -20.4486,
+  "lng": -54.6295
  }
 ];
 window.RECINTOS = [
@@ -3738,4 +3802,4 @@ window.RECINTOS = [
   "fonte": "agrodefesa (LAI)"
  }
 ];
-window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-16", "por_uf": {"BA": {"arroba": 397.65, "kg": 26.51, "semana": "07/12 a 11/12/2026", "variacao_4sem": 2.8}, "GO": {"arroba": 385.8, "kg": 25.72, "semana": "07/12 a 11/12/2026", "variacao_4sem": 2.8}, "MG": {"arroba": 390.6, "kg": 26.04, "semana": "07/12 a 11/12/2026", "variacao_4sem": 4.4}, "MS": {"arroba": 385.5, "kg": 25.7, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.1}, "MT": {"arroba": 370.2, "kg": 24.68, "semana": "07/12 a 11/12/2026", "variacao_4sem": 0.9}, "PA": {"arroba": 396.6, "kg": 26.44, "semana": "07/12 a 11/12/2026", "variacao_4sem": 4.8}, "PR": {"arroba": 402.0, "kg": 26.8, "semana": "07/12 a 11/12/2026", "variacao_4sem": 1.8}, "SP": {"arroba": 391.05, "kg": 26.07, "semana": "07/12 a 11/12/2026", "variacao_4sem": 0.3}, "TO": {"arroba": 391.65, "kg": 26.11, "semana": "07/12 a 11/12/2026", "variacao_4sem": 5.6}}};
+window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-17", "por_uf": {"BA": {"arroba": 397.65, "kg": 26.51, "semana": "07/12 a 11/12/2026", "variacao_4sem": 2.8}, "GO": {"arroba": 385.8, "kg": 25.72, "semana": "07/12 a 11/12/2026", "variacao_4sem": 2.8}, "MG": {"arroba": 390.6, "kg": 26.04, "semana": "07/12 a 11/12/2026", "variacao_4sem": 4.4}, "MS": {"arroba": 385.5, "kg": 25.7, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.1}, "MT": {"arroba": 370.2, "kg": 24.68, "semana": "07/12 a 11/12/2026", "variacao_4sem": 0.9}, "PA": {"arroba": 396.6, "kg": 26.44, "semana": "07/12 a 11/12/2026", "variacao_4sem": 4.8}, "PR": {"arroba": 402.0, "kg": 26.8, "semana": "07/12 a 11/12/2026", "variacao_4sem": 1.8}, "SP": {"arroba": 391.05, "kg": 26.07, "semana": "07/12 a 11/12/2026", "variacao_4sem": 0.3}, "TO": {"arroba": 391.65, "kg": 26.11, "semana": "07/12 a 11/12/2026", "variacao_4sem": 5.6}}};
