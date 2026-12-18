@@ -1,56 +1,6 @@
 // Arquivo gerado por scripts/gerar_dados.py - não edite à mão
-window.LEILOES_ATUALIZADO = "2026-12-17";
+window.LEILOES_ATUALIZADO = "2026-12-18";
 window.LEILOES = [
- {
-  "nome": "Leilão semanal - Casa Branca Leilões",
-  "data": "2026-12-17",
-  "hora": "",
-  "cidade": "Campinorte",
-  "uf": "GO",
-  "local": "Casa Branca Leilões",
-  "leiloeira": "Casa Branca Leilões",
-  "tipo": "",
-  "modalidade": "Presencial",
-  "raca": "",
-  "link": "https://maps.app.goo.gl/vBoVboUADiNmNEFH7",
-  "fonte": "recinto (dia fixo)",
-  "previsto": true,
-  "lat": -14.26955,
-  "lng": -49.142464
- },
- {
-  "nome": "Leilão semanal - Formoso Leilões",
-  "data": "2026-12-17",
-  "hora": "",
-  "cidade": "Formoso",
-  "uf": "GO",
-  "local": "Formoso Leilões",
-  "leiloeira": "Formoso Leilões",
-  "tipo": "",
-  "modalidade": "Presencial",
-  "raca": "",
-  "link": "https://maps.app.goo.gl/ikFzhwVuH7UWjipN6",
-  "fonte": "recinto (dia fixo)",
-  "previsto": true,
-  "lat": -13.653724,
-  "lng": -48.867818
- },
- {
-  "nome": "Leilão Virtual Parceiros Frigobom",
-  "data": "2026-12-17",
-  "hora": "20:00",
-  "cidade": "Sinop",
-  "uf": "MT",
-  "local": "Transmissão: Canal do Boi",
-  "leiloeira": "Ricardo Nicolau Leilões",
-  "tipo": "Geral",
-  "modalidade": "Virtual",
-  "raca": "",
-  "link": "https://arrobaplay.com/leiloes/leilao-virtual-parceiros-frigobom",
-  "fonte": "canal_do_boi",
-  "lat": -11.8604,
-  "lng": -55.5091
- },
  {
   "nome": "Leilão semanal - Bambu Leilões",
   "data": "2026-12-18",
@@ -554,6 +504,40 @@ window.LEILOES = [
   "lng": -49.140695
  },
  {
+  "nome": "Leilão semanal - Casa Branca Leilões",
+  "data": "2027-01-14",
+  "hora": "",
+  "cidade": "Campinorte",
+  "uf": "GO",
+  "local": "Casa Branca Leilões",
+  "leiloeira": "Casa Branca Leilões",
+  "tipo": "",
+  "modalidade": "Presencial",
+  "raca": "",
+  "link": "https://maps.app.goo.gl/vBoVboUADiNmNEFH7",
+  "fonte": "recinto (dia fixo)",
+  "previsto": true,
+  "lat": -14.26955,
+  "lng": -49.142464
+ },
+ {
+  "nome": "Leilão semanal - Formoso Leilões",
+  "data": "2027-01-14",
+  "hora": "",
+  "cidade": "Formoso",
+  "uf": "GO",
+  "local": "Formoso Leilões",
+  "leiloeira": "Formoso Leilões",
+  "tipo": "",
+  "modalidade": "Presencial",
+  "raca": "",
+  "link": "https://maps.app.goo.gl/ikFzhwVuH7UWjipN6",
+  "fonte": "recinto (dia fixo)",
+  "previsto": true,
+  "lat": -13.653724,
+  "lng": -48.867818
+ },
+ {
   "nome": "579º Leilão Virtual Mb Leilões",
   "data": "2027-01-17",
   "hora": "10:00",
@@ -584,6 +568,22 @@ window.LEILOES = [
   "fonte": "canal_do_boi",
   "lat": -11.8604,
   "lng": -55.5091
+ },
+ {
+  "nome": "Leilão Abertura de Temporada 2027",
+  "data": "2027-01-17",
+  "hora": "14:00",
+  "cidade": "Cuiabá",
+  "uf": "MT",
+  "local": "Transmissão: AgroCanal",
+  "leiloeira": "Programa Leilões",
+  "tipo": "Corte",
+  "modalidade": "Transmitido na TV",
+  "raca": "",
+  "link": "https://programaleiloes.com/agenda/leilao/91889-leilao-abertura-de-temporada-2027",
+  "fonte": "programa_leiloes",
+  "lat": -15.601,
+  "lng": -56.0974
  },
  {
   "nome": "Leilão Leiloboi Virtual de Corte",
@@ -3802,4 +3802,4 @@ window.RECINTOS = [
   "fonte": "agrodefesa (LAI)"
  }
 ];
-window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-17", "por_uf": {"BA": {"arroba": 397.65, "kg": 26.51, "semana": "07/12 a 11/12/2026", "variacao_4sem": 2.8}, "GO": {"arroba": 385.8, "kg": 25.72, "semana": "07/12 a 11/12/2026", "variacao_4sem": 2.8}, "MG": {"arroba": 390.6, "kg": 26.04, "semana": "07/12 a 11/12/2026", "variacao_4sem": 4.4}, "MS": {"arroba": 385.5, "kg": 25.7, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.1}, "MT": {"arroba": 370.2, "kg": 24.68, "semana": "07/12 a 11/12/2026", "variacao_4sem": 0.9}, "PA": {"arroba": 396.6, "kg": 26.44, "semana": "07/12 a 11/12/2026", "variacao_4sem": 4.8}, "PR": {"arroba": 402.0, "kg": 26.8, "semana": "07/12 a 11/12/2026", "variacao_4sem": 1.8}, "SP": {"arroba": 391.05, "kg": 26.07, "semana": "07/12 a 11/12/2026", "variacao_4sem": 0.3}, "TO": {"arroba": 391.65, "kg": 26.11, "semana": "07/12 a 11/12/2026", "variacao_4sem": 5.6}}};
+window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-18", "por_uf": {"BA": {"arroba": 397.65, "kg": 26.51, "semana": "07/12 a 11/12/2026", "variacao_4sem": 2.8}, "GO": {"arroba": 385.8, "kg": 25.72, "semana": "07/12 a 11/12/2026", "variacao_4sem": 2.8}, "MG": {"arroba": 390.6, "kg": 26.04, "semana": "07/12 a 11/12/2026", "variacao_4sem": 4.4}, "MS": {"arroba": 385.5, "kg": 25.7, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.1}, "MT": {"arroba": 370.2, "kg": 24.68, "semana": "07/12 a 11/12/2026", "variacao_4sem": 0.9}, "PA": {"arroba": 396.6, "kg": 26.44, "semana": "07/12 a 11/12/2026", "variacao_4sem": 4.8}, "PR": {"arroba": 402.0, "kg": 26.8, "semana": "07/12 a 11/12/2026", "variacao_4sem": 1.8}, "SP": {"arroba": 391.05, "kg": 26.07, "semana": "07/12 a 11/12/2026", "variacao_4sem": 0.3}, "TO": {"arroba": 391.65, "kg": 26.11, "semana": "07/12 a 11/12/2026", "variacao_4sem": 5.6}}};
