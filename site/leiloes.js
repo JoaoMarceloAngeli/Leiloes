@@ -1,23 +1,6 @@
 // Arquivo gerado por scripts/gerar_dados.py - não edite à mão
-window.LEILOES_ATUALIZADO = "2026-12-18";
+window.LEILOES_ATUALIZADO = "2026-12-19";
 window.LEILOES = [
- {
-  "nome": "Leilão semanal - Bambu Leilões",
-  "data": "2026-12-18",
-  "hora": "",
-  "cidade": "Campinorte",
-  "uf": "GO",
-  "local": "Bambu Leilões",
-  "leiloeira": "Bambu Leilões",
-  "tipo": "",
-  "modalidade": "Presencial",
-  "raca": "",
-  "link": "https://maps.app.goo.gl/XLkT73SYQnRxAddk7",
-  "fonte": "recinto (dia fixo)",
-  "previsto": true,
-  "lat": -14.29474,
-  "lng": -49.150588
- },
  {
   "nome": "8° Leilão Giro do Gir",
   "data": "2026-12-19",
@@ -51,22 +34,6 @@ window.LEILOES = [
   "lng": -51.1691
  },
  {
-  "nome": "Leilão Virtual Mercado do Leite",
-  "data": "2026-12-20",
-  "hora": "10:00",
-  "cidade": "Campo Belo",
-  "uf": "MG",
-  "local": "Transmissão: AgroCanal",
-  "leiloeira": "Aliança Agronegócio",
-  "tipo": "Leite",
-  "modalidade": "Virtual",
-  "raca": "",
-  "link": "https://arrobaplay.com/leiloes/leilao-virtual-mercado-do-leite-0f4d",
-  "fonte": "canal_do_boi",
-  "lat": -20.8932,
-  "lng": -45.2699
- },
- {
   "nome": "577º Leilão Virtual Mb Leilões",
   "data": "2026-12-20",
   "hora": "10:00",
@@ -81,6 +48,22 @@ window.LEILOES = [
   "fonte": "canal_do_boi",
   "lat": -15.601,
   "lng": -56.0974
+ },
+ {
+  "nome": "Leilão Virtual Mercado do Leite",
+  "data": "2026-12-20",
+  "hora": "10:00",
+  "cidade": "Campo Belo",
+  "uf": "MG",
+  "local": "Transmissão: AgroCanal",
+  "leiloeira": "Aliança Agronegócio",
+  "tipo": "Leite",
+  "modalidade": "Virtual",
+  "raca": "",
+  "link": "https://arrobaplay.com/leiloes/leilao-virtual-mercado-do-leite-0f4d",
+  "fonte": "canal_do_boi",
+  "lat": -20.8932,
+  "lng": -45.2699
  },
  {
   "nome": "Programa de Domingo - Leilão Encerramento de Temporada 2026",
@@ -536,6 +519,23 @@ window.LEILOES = [
   "previsto": true,
   "lat": -13.653724,
   "lng": -48.867818
+ },
+ {
+  "nome": "Leilão semanal - Bambu Leilões",
+  "data": "2027-01-15",
+  "hora": "",
+  "cidade": "Campinorte",
+  "uf": "GO",
+  "local": "Bambu Leilões",
+  "leiloeira": "Bambu Leilões",
+  "tipo": "",
+  "modalidade": "Presencial",
+  "raca": "",
+  "link": "https://maps.app.goo.gl/XLkT73SYQnRxAddk7",
+  "fonte": "recinto (dia fixo)",
+  "previsto": true,
+  "lat": -14.29474,
+  "lng": -49.150588
  },
  {
   "nome": "579º Leilão Virtual Mb Leilões",
@@ -3802,4 +3802,4 @@ window.RECINTOS = [
   "fonte": "agrodefesa (LAI)"
  }
 ];
-window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-18", "por_uf": {"BA": {"arroba": 397.65, "kg": 26.51, "semana": "07/12 a 11/12/2026", "variacao_4sem": 2.8}, "GO": {"arroba": 385.8, "kg": 25.72, "semana": "07/12 a 11/12/2026", "variacao_4sem": 2.8}, "MG": {"arroba": 390.6, "kg": 26.04, "semana": "07/12 a 11/12/2026", "variacao_4sem": 4.4}, "MS": {"arroba": 385.5, "kg": 25.7, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.1}, "MT": {"arroba": 370.2, "kg": 24.68, "semana": "07/12 a 11/12/2026", "variacao_4sem": 0.9}, "PA": {"arroba": 396.6, "kg": 26.44, "semana": "07/12 a 11/12/2026", "variacao_4sem": 4.8}, "PR": {"arroba": 402.0, "kg": 26.8, "semana": "07/12 a 11/12/2026", "variacao_4sem": 1.8}, "SP": {"arroba": 391.05, "kg": 26.07, "semana": "07/12 a 11/12/2026", "variacao_4sem": 0.3}, "TO": {"arroba": 391.65, "kg": 26.11, "semana": "07/12 a 11/12/2026", "variacao_4sem": 5.6}}};
+window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-19", "por_uf": {"BA": {"arroba": 397.65, "kg": 26.51, "semana": "07/12 a 11/12/2026", "variacao_4sem": 2.8}, "GO": {"arroba": 385.8, "kg": 25.72, "semana": "07/12 a 11/12/2026", "variacao_4sem": 2.8}, "MG": {"arroba": 390.6, "kg": 26.04, "semana": "07/12 a 11/12/2026", "variacao_4sem": 4.4}, "MS": {"arroba": 385.5, "kg": 25.7, "semana": "30/11 a 04/12/2026", "variacao_4sem": 2.1}, "MT": {"arroba": 370.2, "kg": 24.68, "semana": "07/12 a 11/12/2026", "variacao_4sem": 0.9}, "PA": {"arroba": 396.6, "kg": 26.44, "semana": "07/12 a 11/12/2026", "variacao_4sem": 4.8}, "PR": {"arroba": 402.0, "kg": 26.8, "semana": "07/12 a 11/12/2026", "variacao_4sem": 1.8}, "SP": {"arroba": 391.05, "kg": 26.07, "semana": "07/12 a 11/12/2026", "variacao_4sem": 0.3}, "TO": {"arroba": 391.65, "kg": 26.11, "semana": "07/12 a 11/12/2026", "variacao_4sem": 5.6}}};
