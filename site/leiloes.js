@@ -1,38 +1,6 @@
 // Arquivo gerado por scripts/gerar_dados.py - não edite à mão
-window.LEILOES_ATUALIZADO = "2026-12-19";
+window.LEILOES_ATUALIZADO = "2026-12-20";
 window.LEILOES = [
- {
-  "nome": "8° Leilão Giro do Gir",
-  "data": "2026-12-19",
-  "hora": "09:00",
-  "cidade": "Salvador",
-  "uf": "BA",
-  "local": "Transmissão: Remate Web",
-  "leiloeira": "Programa Leilões",
-  "tipo": "Geral",
-  "modalidade": "Transmitido na TV",
-  "raca": "Gir",
-  "link": "https://programaleiloes.com/agenda/leilao/91944-8-leilao-giro-do-gir",
-  "fonte": "programa_leiloes",
-  "lat": -12.9718,
-  "lng": -38.5011
- },
- {
-  "nome": "Inauguração do Instituto Transbordar",
-  "data": "2026-12-19",
-  "hora": "09:00",
-  "cidade": "Londrina",
-  "uf": "PR",
-  "local": "Estúdio de transmissão (local da fazenda não informado)",
-  "leiloeira": "Programa Leilões",
-  "tipo": "Geral",
-  "modalidade": "Virtual",
-  "raca": "",
-  "link": "https://programaleiloes.com/agenda/leilao/91853-inauguracao-do-instituto-transbordar",
-  "fonte": "programa_leiloes",
-  "lat": -23.304,
-  "lng": -51.1691
- },
  {
   "nome": "577º Leilão Virtual Mb Leilões",
   "data": "2026-12-20",
