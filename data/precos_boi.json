@@ -1,60 +1,60 @@
 {
  "fonte": "Conab - preço recebido pelo produtor (boi gordo)",
- "baixado_em": "2026-12-19",
+ "baixado_em": "2026-12-21",
  "por_uf": {
   "BA": {
-   "arroba": 397.65,
-   "kg": 26.51,
-   "semana": "07/12 a 11/12/2026",
-   "variacao_4sem": 2.8
+   "arroba": 390.45,
+   "kg": 26.03,
+   "semana": "14/12 a 18/12/2026",
+   "variacao_4sem": 0.4
   },
   "GO": {
-   "arroba": 385.8,
-   "kg": 25.72,
-   "semana": "07/12 a 11/12/2026",
-   "variacao_4sem": 2.8
+   "arroba": 382.5,
+   "kg": 25.5,
+   "semana": "14/12 a 18/12/2026",
+   "variacao_4sem": 1.0
   },
   "MG": {
-   "arroba": 390.6,
-   "kg": 26.04,
-   "semana": "07/12 a 11/12/2026",
-   "variacao_4sem": 4.4
+   "arroba": 380.1,
+   "kg": 25.34,
+   "semana": "14/12 a 18/12/2026",
+   "variacao_4sem": -0.6
   },
   "MS": {
-   "arroba": 385.5,
-   "kg": 25.7,
-   "semana": "30/11 a 04/12/2026",
-   "variacao_4sem": 2.1
+   "arroba": 384.0,
+   "kg": 25.6,
+   "semana": "14/12 a 18/12/2026",
+   "variacao_4sem": -0.4
   },
   "MT": {
-   "arroba": 370.2,
-   "kg": 24.68,
-   "semana": "07/12 a 11/12/2026",
-   "variacao_4sem": 0.9
+   "arroba": 368.7,
+   "kg": 24.58,
+   "semana": "14/12 a 18/12/2026",
+   "variacao_4sem": -0.8
   },
   "PA": {
-   "arroba": 396.6,
-   "kg": 26.44,
-   "semana": "07/12 a 11/12/2026",
-   "variacao_4sem": 4.8
+   "arroba": 391.65,
+   "kg": 26.11,
+   "semana": "14/12 a 18/12/2026",
+   "variacao_4sem": 2.8
   },
   "PR": {
-   "arroba": 402.0,
-   "kg": 26.8,
-   "semana": "07/12 a 11/12/2026",
-   "variacao_4sem": 1.8
+   "arroba": 401.1,
+   "kg": 26.74,
+   "semana": "14/12 a 18/12/2026",
+   "variacao_4sem": 0.3
   },
   "SP": {
    "arroba": 391.05,
    "kg": 26.07,
-   "semana": "07/12 a 11/12/2026",
-   "variacao_4sem": 0.3
+   "semana": "14/12 a 18/12/2026",
+   "variacao_4sem": -0.1
   },
   "TO": {
-   "arroba": 391.65,
-   "kg": 26.11,
-   "semana": "07/12 a 11/12/2026",
-   "variacao_4sem": 5.6
+   "arroba": 390.0,
+   "kg": 26.0,
+   "semana": "14/12 a 18/12/2026",
+   "variacao_4sem": 2.2
   }
  }
 }
