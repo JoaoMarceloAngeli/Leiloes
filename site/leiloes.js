@@ -1,23 +1,6 @@
 // Arquivo gerado por scripts/gerar_dados.py - não edite à mão
-window.LEILOES_ATUALIZADO = "2026-12-21";
+window.LEILOES_ATUALIZADO = "2026-12-22";
 window.LEILOES = [
- {
-  "nome": "Leilão semanal - Brasil Leilões",
-  "data": "2026-12-21",
-  "hora": "",
-  "cidade": "Porangatu",
-  "uf": "GO",
-  "local": "Brasil Leilões",
-  "leiloeira": "Brasil Leilões",
-  "tipo": "",
-  "modalidade": "Presencial",
-  "raca": "",
-  "link": "https://maps.app.goo.gl/Jt48Wp2jd14m2wt77",
-  "fonte": "recinto (dia fixo)",
-  "previsto": true,
-  "lat": -13.439003,
-  "lng": -49.126895
- },
  {
   "nome": "Leilão semanal - Mara Rosa Leilões",
   "data": "2026-12-22",
@@ -102,6 +85,22 @@ window.LEILOES = [
   "previsto": true,
   "lat": -14.29474,
   "lng": -49.150588
+ },
+ {
+  "nome": "Leilão Mercado do Leite",
+  "data": "2026-12-27",
+  "hora": "10:00",
+  "cidade": "Campo Belo",
+  "uf": "MG",
+  "local": "Transmissão: AgroCanal",
+  "leiloeira": "Aliança Agronegócio",
+  "tipo": "Leite",
+  "modalidade": "Presencial + TV",
+  "raca": "",
+  "link": "https://arrobaplay.com/leiloes/leilao-mercado-do-leite-09b1",
+  "fonte": "canal_do_boi",
+  "lat": -20.8932,
+  "lng": -45.2699
  },
  {
   "nome": "Leilão semanal - Brasil Leilões",
@@ -504,6 +503,23 @@ window.LEILOES = [
   "fonte": "leiloboi",
   "lat": -20.4486,
   "lng": -54.6295
+ },
+ {
+  "nome": "Leilão semanal - Brasil Leilões",
+  "data": "2027-01-18",
+  "hora": "",
+  "cidade": "Porangatu",
+  "uf": "GO",
+  "local": "Brasil Leilões",
+  "leiloeira": "Brasil Leilões",
+  "tipo": "",
+  "modalidade": "Presencial",
+  "raca": "",
+  "link": "https://maps.app.goo.gl/Jt48Wp2jd14m2wt77",
+  "fonte": "recinto (dia fixo)",
+  "previsto": true,
+  "lat": -13.439003,
+  "lng": -49.126895
  },
  {
   "nome": "580º Leilão Virtual Mb Leilões",
@@ -3706,4 +3722,4 @@ window.RECINTOS = [
   "fonte": "agrodefesa (LAI)"
  }
 ];
-window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-21", "por_uf": {"BA": {"arroba": 390.45, "kg": 26.03, "semana": "14/12 a 18/12/2026", "variacao_4sem": 0.4}, "GO": {"arroba": 382.5, "kg": 25.5, "semana": "14/12 a 18/12/2026", "variacao_4sem": 1.0}, "MG": {"arroba": 380.1, "kg": 25.34, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.6}, "MS": {"arroba": 384.0, "kg": 25.6, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.4}, "MT": {"arroba": 368.7, "kg": 24.58, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.8}, "PA": {"arroba": 391.65, "kg": 26.11, "semana": "14/12 a 18/12/2026", "variacao_4sem": 2.8}, "PR": {"arroba": 401.1, "kg": 26.74, "semana": "14/12 a 18/12/2026", "variacao_4sem": 0.3}, "SP": {"arroba": 391.05, "kg": 26.07, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.1}, "TO": {"arroba": 390.0, "kg": 26.0, "semana": "14/12 a 18/12/2026", "variacao_4sem": 2.2}}};
+window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-22", "por_uf": {"BA": {"arroba": 390.45, "kg": 26.03, "semana": "14/12 a 18/12/2026", "variacao_4sem": 0.4}, "GO": {"arroba": 382.5, "kg": 25.5, "semana": "14/12 a 18/12/2026", "variacao_4sem": 1.0}, "MG": {"arroba": 380.1, "kg": 25.34, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.6}, "MS": {"arroba": 384.0, "kg": 25.6, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.4}, "MT": {"arroba": 368.7, "kg": 24.58, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.8}, "PA": {"arroba": 391.65, "kg": 26.11, "semana": "14/12 a 18/12/2026", "variacao_4sem": 2.8}, "PR": {"arroba": 401.1, "kg": 26.74, "semana": "14/12 a 18/12/2026", "variacao_4sem": 0.3}, "SP": {"arroba": 391.05, "kg": 26.07, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.1}, "TO": {"arroba": 390.0, "kg": 26.0, "semana": "14/12 a 18/12/2026", "variacao_4sem": 2.2}}};
