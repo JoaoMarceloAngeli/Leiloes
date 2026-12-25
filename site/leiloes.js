@@ -1,40 +1,6 @@
 // Arquivo gerado por scripts/gerar_dados.py - não edite à mão
-window.LEILOES_ATUALIZADO = "2026-12-24";
+window.LEILOES_ATUALIZADO = "2026-12-25";
 window.LEILOES = [
- {
-  "nome": "Leilão semanal - Casa Branca Leilões",
-  "data": "2026-12-24",
-  "hora": "",
-  "cidade": "Campinorte",
-  "uf": "GO",
-  "local": "Casa Branca Leilões",
-  "leiloeira": "Casa Branca Leilões",
-  "tipo": "",
-  "modalidade": "Presencial",
-  "raca": "",
-  "link": "https://maps.app.goo.gl/vBoVboUADiNmNEFH7",
-  "fonte": "recinto (dia fixo)",
-  "previsto": true,
-  "lat": -14.26955,
-  "lng": -49.142464
- },
- {
-  "nome": "Leilão semanal - Formoso Leilões",
-  "data": "2026-12-24",
-  "hora": "",
-  "cidade": "Formoso",
-  "uf": "GO",
-  "local": "Formoso Leilões",
-  "leiloeira": "Formoso Leilões",
-  "tipo": "",
-  "modalidade": "Presencial",
-  "raca": "",
-  "link": "https://maps.app.goo.gl/ikFzhwVuH7UWjipN6",
-  "fonte": "recinto (dia fixo)",
-  "previsto": true,
-  "lat": -13.653724,
-  "lng": -48.867818
- },
  {
   "nome": "Leilão semanal - Bambu Leilões",
   "data": "2026-12-25",
@@ -520,6 +486,56 @@ window.LEILOES = [
   "previsto": true,
   "lat": -13.443501,
   "lng": -49.140695
+ },
+ {
+  "nome": "Leilão semanal - Casa Branca Leilões",
+  "data": "2027-01-21",
+  "hora": "",
+  "cidade": "Campinorte",
+  "uf": "GO",
+  "local": "Casa Branca Leilões",
+  "leiloeira": "Casa Branca Leilões",
+  "tipo": "",
+  "modalidade": "Presencial",
+  "raca": "",
+  "link": "https://maps.app.goo.gl/vBoVboUADiNmNEFH7",
+  "fonte": "recinto (dia fixo)",
+  "previsto": true,
+  "lat": -14.26955,
+  "lng": -49.142464
+ },
+ {
+  "nome": "Leilão semanal - Formoso Leilões",
+  "data": "2027-01-21",
+  "hora": "",
+  "cidade": "Formoso",
+  "uf": "GO",
+  "local": "Formoso Leilões",
+  "leiloeira": "Formoso Leilões",
+  "tipo": "",
+  "modalidade": "Presencial",
+  "raca": "",
+  "link": "https://maps.app.goo.gl/ikFzhwVuH7UWjipN6",
+  "fonte": "recinto (dia fixo)",
+  "previsto": true,
+  "lat": -13.653724,
+  "lng": -48.867818
+ },
+ {
+  "nome": "Nelore Syagri",
+  "data": "2027-01-24",
+  "hora": "09:00",
+  "cidade": "Nova Ponte",
+  "uf": "MG",
+  "local": "Transmissão: Canal do Criador",
+  "leiloeira": "Programa Leilões",
+  "tipo": "Elite",
+  "modalidade": "Transmitido na TV",
+  "raca": "Nelore PO",
+  "link": "https://programaleiloes.com/agenda/leilao/91896-nelore-syagri",
+  "fonte": "programa_leiloes",
+  "lat": -19.1461,
+  "lng": -47.6779
  },
  {
   "nome": "580º Leilão Virtual Mb Leilões",
@@ -3722,4 +3738,4 @@ window.RECINTOS = [
   "fonte": "agrodefesa (LAI)"
  }
 ];
-window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-24", "por_uf": {"BA": {"arroba": 390.45, "kg": 26.03, "semana": "14/12 a 18/12/2026", "variacao_4sem": 0.4}, "GO": {"arroba": 382.5, "kg": 25.5, "semana": "14/12 a 18/12/2026", "variacao_4sem": 1.0}, "MG": {"arroba": 380.1, "kg": 25.34, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.6}, "MS": {"arroba": 384.0, "kg": 25.6, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.4}, "MT": {"arroba": 368.7, "kg": 24.58, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.8}, "PA": {"arroba": 391.65, "kg": 26.11, "semana": "14/12 a 18/12/2026", "variacao_4sem": 2.8}, "PR": {"arroba": 401.1, "kg": 26.74, "semana": "14/12 a 18/12/2026", "variacao_4sem": 0.3}, "SP": {"arroba": 391.05, "kg": 26.07, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.1}, "TO": {"arroba": 390.0, "kg": 26.0, "semana": "14/12 a 18/12/2026", "variacao_4sem": 2.2}}};
+window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-25", "por_uf": {"BA": {"arroba": 390.45, "kg": 26.03, "semana": "14/12 a 18/12/2026", "variacao_4sem": 0.4}, "GO": {"arroba": 382.5, "kg": 25.5, "semana": "14/12 a 18/12/2026", "variacao_4sem": 1.0}, "MG": {"arroba": 380.1, "kg": 25.34, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.6}, "MS": {"arroba": 384.0, "kg": 25.6, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.4}, "MT": {"arroba": 368.7, "kg": 24.58, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.8}, "PA": {"arroba": 391.65, "kg": 26.11, "semana": "14/12 a 18/12/2026", "variacao_4sem": 2.8}, "PR": {"arroba": 401.1, "kg": 26.74, "semana": "14/12 a 18/12/2026", "variacao_4sem": 0.3}, "SP": {"arroba": 391.05, "kg": 26.07, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.1}, "TO": {"arroba": 390.0, "kg": 26.0, "semana": "14/12 a 18/12/2026", "variacao_4sem": 2.2}}};
