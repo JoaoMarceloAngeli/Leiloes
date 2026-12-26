@@ -1,23 +1,6 @@
 // Arquivo gerado por scripts/gerar_dados.py - não edite à mão
-window.LEILOES_ATUALIZADO = "2026-12-25";
+window.LEILOES_ATUALIZADO = "2026-12-26";
 window.LEILOES = [
- {
-  "nome": "Leilão semanal - Bambu Leilões",
-  "data": "2026-12-25",
-  "hora": "",
-  "cidade": "Campinorte",
-  "uf": "GO",
-  "local": "Bambu Leilões",
-  "leiloeira": "Bambu Leilões",
-  "tipo": "",
-  "modalidade": "Presencial",
-  "raca": "",
-  "link": "https://maps.app.goo.gl/XLkT73SYQnRxAddk7",
-  "fonte": "recinto (dia fixo)",
-  "previsto": true,
-  "lat": -14.29474,
-  "lng": -49.150588
- },
  {
   "nome": "Leilão Mercado do Leite",
   "data": "2026-12-27",
@@ -522,6 +505,23 @@ window.LEILOES = [
   "lng": -48.867818
  },
  {
+  "nome": "Leilão semanal - Bambu Leilões",
+  "data": "2027-01-22",
+  "hora": "",
+  "cidade": "Campinorte",
+  "uf": "GO",
+  "local": "Bambu Leilões",
+  "leiloeira": "Bambu Leilões",
+  "tipo": "",
+  "modalidade": "Presencial",
+  "raca": "",
+  "link": "https://maps.app.goo.gl/XLkT73SYQnRxAddk7",
+  "fonte": "recinto (dia fixo)",
+  "previsto": true,
+  "lat": -14.29474,
+  "lng": -49.150588
+ },
+ {
   "nome": "Nelore Syagri",
   "data": "2027-01-24",
   "hora": "09:00",
@@ -586,18 +586,18 @@ window.LEILOES = [
   "lng": -54.6295
  },
  {
-  "nome": "Leilão Boitel São Pedro",
+  "nome": "Boitel São Pedro",
   "data": "2027-01-25",
   "hora": "19:00",
   "cidade": "Londrina",
   "uf": "PR",
   "local": "Estúdio de transmissão (local da fazenda não informado)",
   "leiloeira": "Programa Leilões",
-  "tipo": "Geral",
+  "tipo": "Elite",
   "modalidade": "Virtual",
-  "raca": "Nelore",
-  "link": "https://canaldocriador.com.br/leilao/leilao-boitel-sao-pedro/",
-  "fonte": "canal_do_criador",
+  "raca": "Nelore PO",
+  "link": "https://programaleiloes.com/agenda/leilao/91897-boitel-sao-pedro",
+  "fonte": "programa_leiloes, canal_do_criador",
   "lat": -23.304,
   "lng": -51.1691
  },
