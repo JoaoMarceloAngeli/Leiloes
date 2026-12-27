@@ -1,5 +1,5 @@
 // Arquivo gerado por scripts/gerar_dados.py - não edite à mão
-window.LEILOES_ATUALIZADO = "2026-12-26";
+window.LEILOES_ATUALIZADO = "2026-12-27";
 window.LEILOES = [
  {
   "nome": "Leilão Mercado do Leite",
@@ -602,18 +602,18 @@ window.LEILOES = [
   "lng": -51.1691
  },
  {
-  "nome": "Leilão Boitel São Pedro",
+  "nome": "Boitel São Pedro.",
   "data": "2027-01-26",
   "hora": "19:00",
   "cidade": "Londrina",
   "uf": "PR",
   "local": "Estúdio de transmissão (local da fazenda não informado)",
   "leiloeira": "Programa Leilões",
-  "tipo": "Geral",
+  "tipo": "Elite",
   "modalidade": "Virtual",
-  "raca": "Nelore",
-  "link": "https://canaldocriador.com.br/leilao/leilao-boitel-sao-pedro-2/",
-  "fonte": "canal_do_criador",
+  "raca": "Nelore PO",
+  "link": "https://programaleiloes.com/agenda/leilao/91902-boitel-sao-pedro",
+  "fonte": "programa_leiloes, canal_do_criador",
   "lat": -23.304,
   "lng": -51.1691
  },
@@ -3738,4 +3738,4 @@ window.RECINTOS = [
   "fonte": "agrodefesa (LAI)"
  }
 ];
-window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-25", "por_uf": {"BA": {"arroba": 390.45, "kg": 26.03, "semana": "14/12 a 18/12/2026", "variacao_4sem": 0.4}, "GO": {"arroba": 382.5, "kg": 25.5, "semana": "14/12 a 18/12/2026", "variacao_4sem": 1.0}, "MG": {"arroba": 380.1, "kg": 25.34, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.6}, "MS": {"arroba": 384.0, "kg": 25.6, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.4}, "MT": {"arroba": 368.7, "kg": 24.58, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.8}, "PA": {"arroba": 391.65, "kg": 26.11, "semana": "14/12 a 18/12/2026", "variacao_4sem": 2.8}, "PR": {"arroba": 401.1, "kg": 26.74, "semana": "14/12 a 18/12/2026", "variacao_4sem": 0.3}, "SP": {"arroba": 391.05, "kg": 26.07, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.1}, "TO": {"arroba": 390.0, "kg": 26.0, "semana": "14/12 a 18/12/2026", "variacao_4sem": 2.2}}};
+window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-27", "por_uf": {"BA": {"arroba": 393.3, "kg": 26.22, "semana": "21/12 a 25/12/2026", "variacao_4sem": -2.7}, "GO": {"arroba": 380.1, "kg": 25.34, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.1}, "MG": {"arroba": 378.75, "kg": 25.25, "semana": "21/12 a 25/12/2026", "variacao_4sem": -2.1}, "MS": {"arroba": 383.85, "kg": 25.59, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.4}, "MT": {"arroba": 368.7, "kg": 24.58, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.8}, "PA": {"arroba": 396.15, "kg": 26.41, "semana": "21/12 a 25/12/2026", "variacao_4sem": 1.4}, "PR": {"arroba": 401.1, "kg": 26.74, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.2}, "SP": {"arroba": 386.4, "kg": 25.76, "semana": "21/12 a 25/12/2026", "variacao_4sem": -1.2}, "TO": {"arroba": 381.6, "kg": 25.44, "semana": "21/12 a 25/12/2026", "variacao_4sem": 0.0}}};
