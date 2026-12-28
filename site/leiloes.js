@@ -1,22 +1,6 @@
 // Arquivo gerado por scripts/gerar_dados.py - não edite à mão
-window.LEILOES_ATUALIZADO = "2026-12-27";
+window.LEILOES_ATUALIZADO = "2026-12-28";
 window.LEILOES = [
- {
-  "nome": "Leilão Mercado do Leite",
-  "data": "2026-12-27",
-  "hora": "10:00",
-  "cidade": "Campo Belo",
-  "uf": "MG",
-  "local": "Transmissão: AgroCanal",
-  "leiloeira": "Aliança Agronegócio",
-  "tipo": "Leite",
-  "modalidade": "Presencial + TV",
-  "raca": "",
-  "link": "https://arrobaplay.com/leiloes/leilao-mercado-do-leite-09b1",
-  "fonte": "canal_do_boi",
-  "lat": -20.8932,
-  "lng": -45.2699
- },
  {
   "nome": "Leilão semanal - Brasil Leilões",
   "data": "2026-12-28",
@@ -618,18 +602,18 @@ window.LEILOES = [
   "lng": -51.1691
  },
  {
-  "nome": "Leilão Boitel São Pedro",
+  "nome": "Boitel São Pedro,",
   "data": "2027-01-27",
   "hora": "19:00",
   "cidade": "Londrina",
   "uf": "PR",
   "local": "Estúdio de transmissão (local da fazenda não informado)",
   "leiloeira": "Programa Leilões",
-  "tipo": "Geral",
+  "tipo": "Elite",
   "modalidade": "Virtual",
-  "raca": "Nelore",
-  "link": "https://canaldocriador.com.br/leilao/leilao-boitel-sao-pedro-3/",
-  "fonte": "canal_do_criador",
+  "raca": "Nelore PO",
+  "link": "https://programaleiloes.com/agenda/leilao/91905-boitel-sao-pedro",
+  "fonte": "programa_leiloes, canal_do_criador",
   "lat": -23.304,
   "lng": -51.1691
  },
@@ -3738,4 +3722,4 @@ window.RECINTOS = [
   "fonte": "agrodefesa (LAI)"
  }
 ];
-window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-27", "por_uf": {"BA": {"arroba": 393.3, "kg": 26.22, "semana": "21/12 a 25/12/2026", "variacao_4sem": -2.7}, "GO": {"arroba": 380.1, "kg": 25.34, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.1}, "MG": {"arroba": 378.75, "kg": 25.25, "semana": "21/12 a 25/12/2026", "variacao_4sem": -2.1}, "MS": {"arroba": 383.85, "kg": 25.59, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.4}, "MT": {"arroba": 368.7, "kg": 24.58, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.8}, "PA": {"arroba": 396.15, "kg": 26.41, "semana": "21/12 a 25/12/2026", "variacao_4sem": 1.4}, "PR": {"arroba": 401.1, "kg": 26.74, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.2}, "SP": {"arroba": 386.4, "kg": 25.76, "semana": "21/12 a 25/12/2026", "variacao_4sem": -1.2}, "TO": {"arroba": 381.6, "kg": 25.44, "semana": "21/12 a 25/12/2026", "variacao_4sem": 0.0}}};
+window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-28", "por_uf": {"BA": {"arroba": 393.3, "kg": 26.22, "semana": "21/12 a 25/12/2026", "variacao_4sem": -2.7}, "GO": {"arroba": 380.1, "kg": 25.34, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.1}, "MG": {"arroba": 378.75, "kg": 25.25, "semana": "21/12 a 25/12/2026", "variacao_4sem": -2.1}, "MS": {"arroba": 383.85, "kg": 25.59, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.4}, "MT": {"arroba": 368.7, "kg": 24.58, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.8}, "PA": {"arroba": 396.15, "kg": 26.41, "semana": "21/12 a 25/12/2026", "variacao_4sem": 1.4}, "PR": {"arroba": 401.1, "kg": 26.74, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.2}, "SP": {"arroba": 386.4, "kg": 25.76, "semana": "21/12 a 25/12/2026", "variacao_4sem": -1.2}, "TO": {"arroba": 381.6, "kg": 25.44, "semana": "21/12 a 25/12/2026", "variacao_4sem": 0.0}}};
