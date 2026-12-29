@@ -1,23 +1,6 @@
 // Arquivo gerado por scripts/gerar_dados.py - não edite à mão
-window.LEILOES_ATUALIZADO = "2026-12-28";
+window.LEILOES_ATUALIZADO = "2026-12-29";
 window.LEILOES = [
- {
-  "nome": "Leilão semanal - Brasil Leilões",
-  "data": "2026-12-28",
-  "hora": "",
-  "cidade": "Porangatu",
-  "uf": "GO",
-  "local": "Brasil Leilões",
-  "leiloeira": "Brasil Leilões",
-  "tipo": "",
-  "modalidade": "Presencial",
-  "raca": "",
-  "link": "https://maps.app.goo.gl/Jt48Wp2jd14m2wt77",
-  "fonte": "recinto (dia fixo)",
-  "previsto": true,
-  "lat": -13.439003,
-  "lng": -49.126895
- },
  {
   "nome": "Leilão semanal - Mara Rosa Leilões",
   "data": "2026-12-29",
@@ -568,6 +551,23 @@ window.LEILOES = [
   "fonte": "leiloboi",
   "lat": -20.4486,
   "lng": -54.6295
+ },
+ {
+  "nome": "Leilão semanal - Brasil Leilões",
+  "data": "2027-01-25",
+  "hora": "",
+  "cidade": "Porangatu",
+  "uf": "GO",
+  "local": "Brasil Leilões",
+  "leiloeira": "Brasil Leilões",
+  "tipo": "",
+  "modalidade": "Presencial",
+  "raca": "",
+  "link": "https://maps.app.goo.gl/Jt48Wp2jd14m2wt77",
+  "fonte": "recinto (dia fixo)",
+  "previsto": true,
+  "lat": -13.439003,
+  "lng": -49.126895
  },
  {
   "nome": "Boitel São Pedro",
@@ -3722,4 +3722,4 @@ window.RECINTOS = [
   "fonte": "agrodefesa (LAI)"
  }
 ];
-window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-28", "por_uf": {"BA": {"arroba": 393.3, "kg": 26.22, "semana": "21/12 a 25/12/2026", "variacao_4sem": -2.7}, "GO": {"arroba": 380.1, "kg": 25.34, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.1}, "MG": {"arroba": 378.75, "kg": 25.25, "semana": "21/12 a 25/12/2026", "variacao_4sem": -2.1}, "MS": {"arroba": 383.85, "kg": 25.59, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.4}, "MT": {"arroba": 368.7, "kg": 24.58, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.8}, "PA": {"arroba": 396.15, "kg": 26.41, "semana": "21/12 a 25/12/2026", "variacao_4sem": 1.4}, "PR": {"arroba": 401.1, "kg": 26.74, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.2}, "SP": {"arroba": 386.4, "kg": 25.76, "semana": "21/12 a 25/12/2026", "variacao_4sem": -1.2}, "TO": {"arroba": 381.6, "kg": 25.44, "semana": "21/12 a 25/12/2026", "variacao_4sem": 0.0}}};
+window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-29", "por_uf": {"BA": {"arroba": 393.3, "kg": 26.22, "semana": "21/12 a 25/12/2026", "variacao_4sem": -2.7}, "GO": {"arroba": 380.1, "kg": 25.34, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.1}, "MG": {"arroba": 378.75, "kg": 25.25, "semana": "21/12 a 25/12/2026", "variacao_4sem": -2.1}, "MS": {"arroba": 383.85, "kg": 25.59, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.4}, "MT": {"arroba": 368.7, "kg": 24.58, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.8}, "PA": {"arroba": 396.15, "kg": 26.41, "semana": "21/12 a 25/12/2026", "variacao_4sem": 1.4}, "PR": {"arroba": 401.1, "kg": 26.74, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.2}, "SP": {"arroba": 386.4, "kg": 25.76, "semana": "21/12 a 25/12/2026", "variacao_4sem": -1.2}, "TO": {"arroba": 381.6, "kg": 25.44, "semana": "21/12 a 25/12/2026", "variacao_4sem": 0.0}}};
