@@ -1,23 +1,6 @@
 // Arquivo gerado por scripts/gerar_dados.py - não edite à mão
-window.LEILOES_ATUALIZADO = "2026-12-30";
+window.LEILOES_ATUALIZADO = "2026-12-31";
 window.LEILOES = [
- {
-  "nome": "Leilão semanal - Sindicato Rural de Porangatu",
-  "data": "2026-12-30",
-  "hora": "",
-  "cidade": "Porangatu",
-  "uf": "GO",
-  "local": "Parque de Exposições Agropecuárias Hilton Monteiro da Rocha",
-  "leiloeira": "Sindicato Rural de Porangatu",
-  "tipo": "",
-  "modalidade": "Presencial",
-  "raca": "",
-  "link": "https://maps.app.goo.gl/WwFzUXauDNWgKEea8",
-  "fonte": "recinto (dia fixo)",
-  "previsto": true,
-  "lat": -13.443501,
-  "lng": -49.140695
- },
  {
   "nome": "Leilão semanal - Casa Branca Leilões",
   "data": "2026-12-31",
@@ -602,6 +585,23 @@ window.LEILOES = [
   "lng": -51.1691
  },
  {
+  "nome": "Leilão semanal - Sindicato Rural de Porangatu",
+  "data": "2027-01-27",
+  "hora": "",
+  "cidade": "Porangatu",
+  "uf": "GO",
+  "local": "Parque de Exposições Agropecuárias Hilton Monteiro da Rocha",
+  "leiloeira": "Sindicato Rural de Porangatu",
+  "tipo": "",
+  "modalidade": "Presencial",
+  "raca": "",
+  "link": "https://maps.app.goo.gl/WwFzUXauDNWgKEea8",
+  "fonte": "recinto (dia fixo)",
+  "previsto": true,
+  "lat": -13.443501,
+  "lng": -49.140695
+ },
+ {
   "nome": "Boitel São Pedro,",
   "data": "2027-01-27",
   "hora": "19:00",
@@ -661,7 +661,7 @@ window.LEILOES = [
   "modalidade": "Presencial",
   "raca": "Nelore",
   "link": "https://www.nelore.org.br/agenda-de-leiloes/",
-  "fonte": "acnb_nelore",
+  "fonte": "acnb_nelore, programa_leiloes",
   "lat": -20.4486,
   "lng": -54.6295
  },
@@ -3722,4 +3722,4 @@ window.RECINTOS = [
   "fonte": "agrodefesa (LAI)"
  }
 ];
-window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-30", "por_uf": {"BA": {"arroba": 393.3, "kg": 26.22, "semana": "21/12 a 25/12/2026", "variacao_4sem": -2.7}, "GO": {"arroba": 380.1, "kg": 25.34, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.1}, "MG": {"arroba": 378.75, "kg": 25.25, "semana": "21/12 a 25/12/2026", "variacao_4sem": -2.1}, "MS": {"arroba": 383.85, "kg": 25.59, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.4}, "MT": {"arroba": 368.7, "kg": 24.58, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.8}, "PA": {"arroba": 396.15, "kg": 26.41, "semana": "21/12 a 25/12/2026", "variacao_4sem": 1.4}, "PR": {"arroba": 401.1, "kg": 26.74, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.2}, "SP": {"arroba": 386.4, "kg": 25.76, "semana": "21/12 a 25/12/2026", "variacao_4sem": -1.2}, "TO": {"arroba": 381.6, "kg": 25.44, "semana": "21/12 a 25/12/2026", "variacao_4sem": 0.0}}};
+window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-31", "por_uf": {"BA": {"arroba": 393.3, "kg": 26.22, "semana": "21/12 a 25/12/2026", "variacao_4sem": -2.7}, "GO": {"arroba": 380.1, "kg": 25.34, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.1}, "MG": {"arroba": 378.75, "kg": 25.25, "semana": "21/12 a 25/12/2026", "variacao_4sem": -2.1}, "MS": {"arroba": 383.85, "kg": 25.59, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.4}, "MT": {"arroba": 368.7, "kg": 24.58, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.8}, "PA": {"arroba": 396.15, "kg": 26.41, "semana": "21/12 a 25/12/2026", "variacao_4sem": 1.4}, "PR": {"arroba": 401.1, "kg": 26.74, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.2}, "SP": {"arroba": 386.4, "kg": 25.76, "semana": "21/12 a 25/12/2026", "variacao_4sem": -1.2}, "TO": {"arroba": 381.6, "kg": 25.44, "semana": "21/12 a 25/12/2026", "variacao_4sem": 0.0}}};
