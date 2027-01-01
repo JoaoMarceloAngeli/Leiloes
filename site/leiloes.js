@@ -1,40 +1,6 @@
 // Arquivo gerado por scripts/gerar_dados.py - não edite à mão
-window.LEILOES_ATUALIZADO = "2026-12-31";
+window.LEILOES_ATUALIZADO = "2027-01-01";
 window.LEILOES = [
- {
-  "nome": "Leilão semanal - Casa Branca Leilões",
-  "data": "2026-12-31",
-  "hora": "",
-  "cidade": "Campinorte",
-  "uf": "GO",
-  "local": "Casa Branca Leilões",
-  "leiloeira": "Casa Branca Leilões",
-  "tipo": "",
-  "modalidade": "Presencial",
-  "raca": "",
-  "link": "https://maps.app.goo.gl/vBoVboUADiNmNEFH7",
-  "fonte": "recinto (dia fixo)",
-  "previsto": true,
-  "lat": -14.26955,
-  "lng": -49.142464
- },
- {
-  "nome": "Leilão semanal - Formoso Leilões",
-  "data": "2026-12-31",
-  "hora": "",
-  "cidade": "Formoso",
-  "uf": "GO",
-  "local": "Formoso Leilões",
-  "leiloeira": "Formoso Leilões",
-  "tipo": "",
-  "modalidade": "Presencial",
-  "raca": "",
-  "link": "https://maps.app.goo.gl/ikFzhwVuH7UWjipN6",
-  "fonte": "recinto (dia fixo)",
-  "previsto": true,
-  "lat": -13.653724,
-  "lng": -48.867818
- },
  {
   "nome": "Leilão semanal - Bambu Leilões",
   "data": "2027-01-01",
@@ -618,6 +584,40 @@ window.LEILOES = [
   "lng": -51.1691
  },
  {
+  "nome": "Leilão semanal - Casa Branca Leilões",
+  "data": "2027-01-28",
+  "hora": "",
+  "cidade": "Campinorte",
+  "uf": "GO",
+  "local": "Casa Branca Leilões",
+  "leiloeira": "Casa Branca Leilões",
+  "tipo": "",
+  "modalidade": "Presencial",
+  "raca": "",
+  "link": "https://maps.app.goo.gl/vBoVboUADiNmNEFH7",
+  "fonte": "recinto (dia fixo)",
+  "previsto": true,
+  "lat": -14.26955,
+  "lng": -49.142464
+ },
+ {
+  "nome": "Leilão semanal - Formoso Leilões",
+  "data": "2027-01-28",
+  "hora": "",
+  "cidade": "Formoso",
+  "uf": "GO",
+  "local": "Formoso Leilões",
+  "leiloeira": "Formoso Leilões",
+  "tipo": "",
+  "modalidade": "Presencial",
+  "raca": "",
+  "link": "https://maps.app.goo.gl/ikFzhwVuH7UWjipN6",
+  "fonte": "recinto (dia fixo)",
+  "previsto": true,
+  "lat": -13.653724,
+  "lng": -48.867818
+ },
+ {
   "nome": "Leilão Nelore Zoller 2027",
   "data": "2027-01-29",
   "hora": "19:00",
@@ -682,6 +682,22 @@ window.LEILOES = [
   "lng": -56.0974
  },
  {
+  "nome": "Estância Ferrari",
+  "data": "2027-01-31",
+  "hora": "10:00",
+  "cidade": "Londrina",
+  "uf": "PR",
+  "local": "Estúdio de transmissão (local da fazenda não informado)",
+  "leiloeira": "Programa Leilões",
+  "tipo": "Leite",
+  "modalidade": "Virtual",
+  "raca": "Gir Leiteiro",
+  "link": "https://programaleiloes.com/agenda/leilao/91915-estancia-ferrari",
+  "fonte": "programa_leiloes",
+  "lat": -23.304,
+  "lng": -51.1691
+ },
+ {
   "nome": "Leilão Nelore Zoller 2027",
   "data": "2027-01-31",
   "hora": "12:00",
@@ -693,7 +709,7 @@ window.LEILOES = [
   "modalidade": "Presencial",
   "raca": "Nelore",
   "link": "https://www.nelore.org.br/agenda-de-leiloes/",
-  "fonte": "acnb_nelore",
+  "fonte": "acnb_nelore, programa_leiloes",
   "lat": -20.4486,
   "lng": -54.6295
  },
@@ -3722,4 +3738,4 @@ window.RECINTOS = [
   "fonte": "agrodefesa (LAI)"
  }
 ];
-window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2026-12-31", "por_uf": {"BA": {"arroba": 393.3, "kg": 26.22, "semana": "21/12 a 25/12/2026", "variacao_4sem": -2.7}, "GO": {"arroba": 380.1, "kg": 25.34, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.1}, "MG": {"arroba": 378.75, "kg": 25.25, "semana": "21/12 a 25/12/2026", "variacao_4sem": -2.1}, "MS": {"arroba": 383.85, "kg": 25.59, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.4}, "MT": {"arroba": 368.7, "kg": 24.58, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.8}, "PA": {"arroba": 396.15, "kg": 26.41, "semana": "21/12 a 25/12/2026", "variacao_4sem": 1.4}, "PR": {"arroba": 401.1, "kg": 26.74, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.2}, "SP": {"arroba": 386.4, "kg": 25.76, "semana": "21/12 a 25/12/2026", "variacao_4sem": -1.2}, "TO": {"arroba": 381.6, "kg": 25.44, "semana": "21/12 a 25/12/2026", "variacao_4sem": 0.0}}};
+window.PRECOS = {"fonte": "Conab - preço recebido pelo produtor (boi gordo)", "baixado_em": "2027-01-01", "por_uf": {"BA": {"arroba": 393.3, "kg": 26.22, "semana": "21/12 a 25/12/2026", "variacao_4sem": -2.7}, "GO": {"arroba": 380.1, "kg": 25.34, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.1}, "MG": {"arroba": 378.75, "kg": 25.25, "semana": "21/12 a 25/12/2026", "variacao_4sem": -2.1}, "MS": {"arroba": 383.85, "kg": 25.59, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.4}, "MT": {"arroba": 368.7, "kg": 24.58, "semana": "14/12 a 18/12/2026", "variacao_4sem": -0.8}, "PA": {"arroba": 396.15, "kg": 26.41, "semana": "21/12 a 25/12/2026", "variacao_4sem": 1.4}, "PR": {"arroba": 401.1, "kg": 26.74, "semana": "21/12 a 25/12/2026", "variacao_4sem": -0.2}, "SP": {"arroba": 386.4, "kg": 25.76, "semana": "21/12 a 25/12/2026", "variacao_4sem": -1.2}, "TO": {"arroba": 381.6, "kg": 25.44, "semana": "21/12 a 25/12/2026", "variacao_4sem": 0.0}}};
