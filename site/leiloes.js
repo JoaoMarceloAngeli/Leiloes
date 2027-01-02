@@ -1,23 +1,6 @@
 // Arquivo gerado por scripts/gerar_dados.py - não edite à mão
-window.LEILOES_ATUALIZADO = "2027-01-01";
+window.LEILOES_ATUALIZADO = "2027-01-02";
 window.LEILOES = [
- {
-  "nome": "Leilão semanal - Bambu Leilões",
-  "data": "2027-01-01",
-  "hora": "",
-  "cidade": "Campinorte",
-  "uf": "GO",
-  "local": "Bambu Leilões",
-  "leiloeira": "Bambu Leilões",
-  "tipo": "",
-  "modalidade": "Presencial",
-  "raca": "",
-  "link": "https://maps.app.goo.gl/XLkT73SYQnRxAddk7",
-  "fonte": "recinto (dia fixo)",
-  "previsto": true,
-  "lat": -14.29474,
-  "lng": -49.150588
- },
  {
   "nome": "Leilão semanal - Brasil Leilões",
   "data": "2027-01-04",
@@ -618,6 +601,23 @@ window.LEILOES = [
   "lng": -48.867818
  },
  {
+  "nome": "Leilão semanal - Bambu Leilões",
+  "data": "2027-01-29",
+  "hora": "",
+  "cidade": "Campinorte",
+  "uf": "GO",
+  "local": "Bambu Leilões",
+  "leiloeira": "Bambu Leilões",
+  "tipo": "",
+  "modalidade": "Presencial",
+  "raca": "",
+  "link": "https://maps.app.goo.gl/XLkT73SYQnRxAddk7",
+  "fonte": "recinto (dia fixo)",
+  "previsto": true,
+  "lat": -14.29474,
+  "lng": -49.150588
+ },
+ {
   "nome": "Leilão Nelore Zoller 2027",
   "data": "2027-01-29",
   "hora": "19:00",
@@ -742,6 +742,22 @@ window.LEILOES = [
   "raca": "",
   "link": "https://leiloboi.com/leiloes/leilao-leiloboi-virtual-de-corte-4081",
   "fonte": "leiloboi",
+  "lat": -20.4486,
+  "lng": -54.6295
+ },
+ {
+  "nome": "Leilão Nelore Zoller",
+  "data": "2027-02-01",
+  "hora": "19:15",
+  "cidade": "Campo Grande",
+  "uf": "MS",
+  "local": "Transmissão: Canal Rural",
+  "leiloeira": "Programa Leilões",
+  "tipo": "Elite",
+  "modalidade": "Transmitido na TV",
+  "raca": "Nelore PO",
+  "link": "https://programaleiloes.com/agenda/leilao/91922-leilao-nelore-zoller",
+  "fonte": "programa_leiloes",
   "lat": -20.4486,
   "lng": -54.6295
  }
